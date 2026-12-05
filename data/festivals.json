@@ -1,9 +1,9 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-03T20:05:16.326Z",
+    "fetchedAt": "2026-12-05T01:35:34.389Z",
     "rangeStart": "2026-01-01",
     "rangeEnd": "2027-12-31",
-    "count": 884,
+    "count": 885,
     "source": "한국관광공사 TourAPI 4.0 (KorService2/searchFestival2)"
   },
   "festivals": [
@@ -1246,8 +1246,8 @@
       "sido": "경기",
       "sigungu": "파주시",
       "address": "경기도 파주시 탄현면 헤이리로 16",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/22/4140222_image2_1.jpg",
-      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/22/4140222_image3_1.jpg",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image2_1.jpg",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image3_1.jpg",
       "tel": "031-870-9110",
       "homepage": "https://www.ntok.go.kr/sasc",
       "overview": "2026 국립극장 쏙쏙들이 페스티벌은 국립극장 무대예술지원센터에서 진행하는 축제 프로그램이다. 본 행사는 시민들이 일상 속에서 공연예술을 쉽게 접할 수 있도록 기획된 행사이다. 해당 페스티벌은 매월 둘째 주와 넷째 주 토요일마다 정기적으로 운영되며 본 축제에서 선보이는 다양한 공연예술 프로그램의 관람료는 전액 무료이다. 이는 지역 시민들의 문화 향유 기회를 확대하기 위한 목적으로 운영된다. 페스티벌의 공연이 개최되는 장소는 국립극장 무대예술지원센터 1층에 위치한 체험극장 \"쏙\"이다. 축제 공연의 입장권은 공연 당일 오후 12시부터 현장 안내 데스크에서 선착순으로 배부된다. 해당 입장권은 객석의 좌석수에 따라 조기 마감 될 수 있다. 본 축제는 남녀노소 누구나 익숙하고 편안하게 감상하며 모든 세대가 함께 호흡하고 즐길 수 있는 역동적인 무대들로 구성된다. 축제 참여 아티스트들은 대중적인 장르를 기반으로 자신들만의 독창적인 스타일을 선보인다.",
@@ -1269,12 +1269,12 @@
       ],
       "lng": 126.6946859929,
       "lat": 37.7832839326,
-      "modifiedTime": "20261117173306",
+      "modifiedTime": "20261204100838",
       "place": "국립극장 무대예술지원센터",
       "playtime": "14:00~15:00",
       "fee": "무료",
       "sponsor": "국립극장 무대예술지원센터",
-      "program": "- 기간 : 2026년 11월 28일 / 14:00\n- 공연명 : 〈라틴 키친 루나의 애프터눈 티〉 (LaKiLu's Afternoon Tea)\n- 출연 : 라틴 키친 루나\n- 장르 : 라틴 음악",
+      "program": "- 기간 : 2026년 12월 12일 / 14:00\n- 공연명 : 〈연희일체〉\n- 출연 : IN풍류\n- 장르 : 전통연희",
       "photos": [
         "https://tong.visitkorea.or.kr/cms/resource/48/4068448_image2_1.jpg",
         "https://tong.visitkorea.or.kr/cms/resource/50/4068450_image2_1.jpg",
@@ -15024,45 +15024,6 @@
       ]
     },
     {
-      "id": "2640874",
-      "title": "서울라이트 DDP 가을",
-      "startDate": "2026-09-03",
-      "endDate": "2026-09-13",
-      "sido": "서울",
-      "sigungu": "중구",
-      "address": "서울특별시 중구 을지로 281 (을지로7가)",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/71/4124771_image2_1.jpg",
-      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/71/4124771_image3_1.jpg",
-      "tel": "02-2153-0000",
-      "homepage": "https://ddp.or.kr/",
-      "overview": "서울 도심을 환하게 비춰줄 세계 최대 비정형 미디어아트 축제 [서울라이트 DDP 2026 가을]이 오는 9월 3일부터 13일까지 11일간 동대문디자인플라자(DDP)에서 개최된다. ‘DAYBREAKER’를 테마로, 어둠을 깨고 새로운 빛을 여는 혁신과 도전정신을 가을·겨울·카운트다운 세 개의 축제를 통해 선보인다. 그 첫 장을 여는 [서울라이트 DDP 2026 가을]은 ‘K-Original Light’를 주제로, 오늘의 한국 문화를 이루어온 근원적인 빛을 조명한다. 이번 행사에서는 특히 백남준의 철학을 바탕으로 라이브 퍼포먼스와 실시간 반응형 미디어아트를 통해 서울라이트 DDP 최초의 새로운 무대를 선보인다. 또한, 유영국의 작품과 한글을 현대적으로 재해석한 미디어아트, 빛과 소리·레이저가 결합된 퍼포먼스까지 더해져 앞으로의 서울라이트 DDP를 기억하게 될 또 하나의 시작을 만들어 본다.",
-      "tags": [
-        "가을"
-      ],
-      "months": [
-        "2026-09"
-      ],
-      "lng": 127.0095547691,
-      "lat": 37.5660539726,
-      "modifiedTime": "20261014161346",
-      "place": "동대문디자인플라자",
-      "playtime": "19:30~22:30",
-      "fee": "무료",
-      "sponsor": "서울특별시 / 서울디자인재단",
-      "program": "1. 메인 프로그램\n1) 미디어파사드\n- The Break Pointㅣ백남준×버스데이\n- 내 안의 산을 찾아서ㅣ유영국×권하윤\n- 말이 빛나는 밤ㅣ청구영언×투그레이\n\n2) 레이저아트\n- 미래의 빛, 시간의 울림을 통과하다ㅣDDP 365라이트x윤제호\n\n3) 라이브 퍼포먼스\n- IDIOTAPE(이디오테잎)\n- SION(시온)\n- HYPNOSIS THERAPY(힙노시스 테라피)\n- SOULSCPAE(소울스케이프)\n\n2. 이벤트\n- SNS 팔로우 이벤트\n- 관람 인증 이벤트\n- 개막식 선착순 굿즈 이벤트",
-      "photos": [
-        "https://tong.visitkorea.or.kr/cms/resource/64/4124764_image2_1.png",
-        "https://tong.visitkorea.or.kr/cms/resource/65/4124765_image2_1.png",
-        "https://tong.visitkorea.or.kr/cms/resource/66/4124766_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/67/4124767_image2_1.JPG",
-        "https://tong.visitkorea.or.kr/cms/resource/68/4124768_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/72/4124772_image2_1.JPG",
-        "https://tong.visitkorea.or.kr/cms/resource/73/4124773_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/74/4124774_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/75/4124775_image2_1.JPG"
-      ]
-    },
-    {
       "id": "4099532",
       "title": "2026 별바다부산 「나이트 캠크닉」",
       "startDate": "2026-09-04",
@@ -24748,7 +24709,7 @@
       ],
       "lng": 127.0669780179,
       "lat": 37.5805935238,
-      "modifiedTime": "20261013172928",
+      "modifiedTime": "20261204163524",
       "place": "배봉산근린공원 열린광장",
       "playtime": "12:00~17:00",
       "fee": "무료",
@@ -24756,10 +24717,10 @@
       "program": "1. 무대행사\n- 무대 레크리에이션, 사전공연(2팀), 국가대표 마술공연, 청소년 동아리 예술 발표(11팀), 초청공연(CJ ENM 쇼미더머니11 준우승 래퍼 허성현)\n2. 참여행사\n- 청소년 참여 체험 프로그램 3종, 농구 선수 사인볼 증정 사회자 이벤트 등\n3. 체험행사\n- DDM청소년아지트 등 유관기관 체험·홍보부스 12개\n4. 부대시설\n- 아치형 입구 게이트, 커뮤니티 아트 메시지 포토존, 그늘막 차양 객석, 피크닉 보드게임존",
       "photos": [
         "https://tong.visitkorea.or.kr/cms/resource/39/4123039_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/40/4123040_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/41/4123041_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/44/4123044_image2_1.jpg",
         "https://tong.visitkorea.or.kr/cms/resource/43/4123043_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/44/4123044_image2_1.jpg"
+        "https://tong.visitkorea.or.kr/cms/resource/41/4123041_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/40/4123040_image2_1.jpg"
       ]
     },
     {
@@ -29509,12 +29470,12 @@
       ],
       "lng": 127.0630730098,
       "lat": 37.5088619974,
-      "modifiedTime": "20261203104155",
+      "modifiedTime": "20261204141628",
       "place": "삼성역 5번 출구 무역센터 디지털 미디어 일대 광장",
       "playtime": "12:00 ~ 22:00",
       "fee": "무료",
       "sponsor": "강남아이즈 / WTC Seoul, CJ CGV, The JoongAng, HYUNDAI FUTURENET, Invent Partners",
-      "program": "1. 메인프로그램\n- 초대형 미디어아트 퍼포먼스 쇼\n2. 부대프로그램\n- 버스킹 공연, 푸드 스트리트\n3. 소비자 참여 프로그램\n- 브랜드데이 이벤트\n4. 기타 내용\n- 개막쇼, 사일런트 디제잉 파티",
+      "program": "1. 윈터페스타 개막쇼\n- 홍보대사 츄(CHUU)의 축하공연과 화려한 개막 세레머니, 그랜드 피날레 미디어쇼\n\n2. 초대형 미디어아트 퍼포먼스\n- 축제 기간 동안 매일 14회, 초대형 미디어아트와 겨울 테마 영상이 어우러진 환상적인 미디어쇼 진행\n\n3. 브랜디데이 이벤트\n- 매일 새로운 브랜드의 상품을 만날 수 있는 특별한 이벤트\n* 기념품은 일일 준비 수량 소진 시까지 제공\n\n4. 버스킹 공연\n- 팝페라, R&B, K-POP, 밴드, 마술 등 다양한 장르의 아티스트들이 참여하는 버스킹 공연 총 12회 진행\n\n5. 크리스마스이브 사일런트 디스코\n- 무선 헤드셋으로 음악을 즐기는 특별한 사일런트 디제잉 파티\n* 사전 예약 관련 내용은 추후 안내되며, 운영 시간 및 참여 인원은 현장 상황에 따라 변동될 수 있습니다.\n\n6. 푸드 스트리트\n- 겨울철 생각나는 다양한 먹거리를 즐길 수 있는 푸드 스트리트",
       "photos": [
         "https://tong.visitkorea.or.kr/cms/resource/52/3579652_image2_1.jpg",
         "https://tong.visitkorea.or.kr/cms/resource/59/4184559_image2_1.png",
@@ -30226,6 +30187,80 @@
       "program": "〈2026 쿼드, 연극의 질문들 : 진화하는 텍스트〉\n본 프로젝트는 연극의 본질인 '텍스트'에 주목하며, 시대를 초월해 끊임없이 새롭게 해석되는 희곡의 힘을 통해 동시대 연극의 현재와 미래를 탐색한다. 윌리엄 셰익스피어부터 현대 희곡, 그리고 동시대 한국 연극 텍스트에 이르기까지, 다섯 편의 작품은 한국 연극의 황금기를 이끈 김아라, 김광보, 김우옥, 이성열, 한태숙 다섯 명의 거장 연출가를 통해 새롭게 진화한다.\n\n〈서안화차〉는 한태숙이 직접 쓰고 연출한 작품으로 2003년 정미소 소극장에서 초연되었다. 초연 당시 동아연극상 작품상, 연출상, 무대미술상, 연기상을 휩쓸었을 만큼 평단의 주목을 받았다.\n〈서안화차〉는 한태숙 연출의 작품 중에서도 비교적 재공연이 많은 편에 속하는데, 2005년 제 12회 베세토연극제 초청작에 선정 공연, 2008년 극단 물리 창단 10주년 기념 공연, 2015년 재공연에 이르기까지 시대의 변화 속에서도 꾸준히 관객과 평단의 주목을 받아온 작품이다. 당시만 해도 '파격적'이라 할 수 있었던 '동성애적 인물'인 상곤을 중심으로 한 인간의 욕망에서 출발한 연극이 시간과 기억은 물론 공간까지도 무한히 확장될 수 있다는 연극 특유의 힘을 밀도 있게 그려냈다."
     },
     {
+      "id": "2640874",
+      "title": "서울라이트 DDP 겨울",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-31",
+      "sido": "서울",
+      "sigungu": "중구",
+      "address": "서울특별시 중구 을지로 281 (을지로7가) 동대문디자인플라자",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image2_1.png",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image3_1.png",
+      "tel": "02-2153-0000",
+      "homepage": "https://ddp.or.kr/",
+      "overview": "올 겨울, 222m의 DDP 외벽을 감싼 거대한 리본이 풀리며 흔한 연말의 풍경을 넘어선 새로운 빛이 쏟아진다. 대한민국을 대표하는 ‘K-아이콘’들이 가장 낯설고 압도적인 빛으로 다시 태어나는 순간, 지금 서울을 움직이는 다섯 가지 빛이 거대한 캔버스 위에서 만나 서울의 겨울 밤을 찬란하게 물들인다. 서울의 마스코트 ‘해치&소울프렌즈’와 대표 캐릭터 ‘카카오프렌즈’가 함께 만든 유쾌한 미디어 파사드에, 감각적인 국내 아티스트 모스그래픽, 오요우, 성립의 독창적인 작품이 더해져 DDP 222m 외벽을 다섯 가지 빛깔로 채운다. 더불어 크리스마스 분위기로 가득 꾸며진 DDP 곳곳에서 잊지 못할 겨울의 추억을 만들 수 있으며, 한 해의 마지막 밤에는 열기를 더하는 아티스트 공연과 밤하늘을 수놓는 화려한 불꽃쇼가 어우러지는 카운트다운을 통해 가장 특별한 새해를 맞이할 수 있다.",
+      "tags": [
+        "겨울"
+      ],
+      "months": [
+        "2026-12"
+      ],
+      "lng": 127.0108903555,
+      "lat": 37.5680445877,
+      "modifiedTime": "20261204141042",
+      "place": "동대문디자인플라자",
+      "playtime": "18:00~22:00",
+      "fee": "무료",
+      "sponsor": "서울특별시 / 서울디자인재단",
+      "program": "1. 미디어파사드\n- Open the Box | 모스그래픽\n- FRIENDS UNIVERSE: Finding Stars | 카카오프렌즈\n- 빛나는 모든 계절 | 오요우\n- Between the Lines | 성립\n- Seoulful Winter | 해치&소울프렌즈\n\n2. DDP 카운트다운\n- 미디어파사드 / 카운트다운ㆍ불꽃쇼\n- 라이브 공연 | 장기하, 힙노시스테라피",
+      "photos": [
+        "https://tong.visitkorea.or.kr/cms/resource/17/4185717_image2_1.png",
+        "https://tong.visitkorea.or.kr/cms/resource/20/4185720_image2_1.png",
+        "https://tong.visitkorea.or.kr/cms/resource/18/4185718_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/19/4185719_image2_1.jpg"
+      ]
+    },
+    {
+      "id": "3434800",
+      "title": "온천천 빛축제",
+      "startDate": "2026-12-18",
+      "endDate": "2027-02-10",
+      "sido": "부산",
+      "sigungu": "동래구",
+      "address": "부산광역시 동래구 온천천로 151 (명륜동) 온천천(동래역 하부~수안초등학교 앞)",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/92/4185492_image2_1.jpg",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/92/4185492_image3_1.jpg",
+      "tel": "051-550-6642",
+      "homepage": "https://www.dongnae.go.kr",
+      "overview": "제4회 온천천 빛 축제는 부산광역시 동래구가 주최·주관하는 겨울 야외 빛 축제이다. 2026년 12월 18일부터 2027년 2월 10일까지 도시철도 동래역 4번 출구 하부에서 수안초등학교 앞까지 이어지는 약 1.1km의 온천천 산책로에서 열리는 행사이다. 올해 주제는 ‘바다를 꿈꾸는 온천천’이다. 축제장은 바다를 주제로 한 여섯 구역으로 이어지며, 파도와 고래, 문어, 해파리 등 바다를 소재로 한 빛 조형물과 경관조명을 전시한다. 동래역 하부에서는 해파리 조형물과 물결 조명을 볼 수 있으며, 수안초등학교 앞 큰나무쉼터 일원에는 별주부전 이야기를 소재로 한 빛 연출을 마련한다. 빛 조형물은 축제 기간 매일 오후 5시부터 오후 11시까지 점등하며 관람은 무료이다. 개막일에는 점등식과 축하공연을 진행하며, 12월 31일까지 인공눈 체험, 버스킹 공연, 자가발전 자전거 체험과 푸드트럭존을 운영한다.",
+      "tags": [
+        "불꽃/야경",
+        "겨울"
+      ],
+      "months": [
+        "2026-12",
+        "2027-01",
+        "2027-02"
+      ],
+      "lng": 129.0790169004,
+      "lat": 35.2059399036,
+      "modifiedTime": "20261204105459",
+      "place": "온천천(동래역 하부~수안초등학교 앞)",
+      "playtime": "17:00~23:00",
+      "fee": "무료",
+      "sponsor": "동래구",
+      "program": "1. 메인프로그램\n- 빛 조형물 전시 : 고래·문어·해파리 등 빛 조형물 및 별주부전 테마 조명\n2. 부대프로그램\n- 점등식 및 문화공연 : 점등식, 버스킹\n3. 관람객 참여 프로그램\n- 눈꽃광장 인공눈 체험, 자가발전 자전거 조명 밝히기\n4. 먹거리\n- 푸드트럭 7대",
+      "photos": [
+        "https://tong.visitkorea.or.kr/cms/resource/90/4185490_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/95/4185495_image2_1.png",
+        "https://tong.visitkorea.or.kr/cms/resource/93/4185493_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/94/4185494_image2_1.png",
+        "https://tong.visitkorea.or.kr/cms/resource/91/4185491_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/72/3574272_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/74/3574274_image2_1.jpg"
+      ]
+    },
+    {
       "id": "4178087",
       "title": "제3회 익산 크리스마스 마켓",
       "startDate": "2026-12-18",
@@ -30439,9 +30474,9 @@
       ],
       "lng": 127.030740311,
       "lat": 37.5007217702,
-      "modifiedTime": "20261126132127",
+      "modifiedTime": "20261204113757",
       "place": "한국과학기술회관 B1F~1F",
-      "playtime": "10:00~17:00",
+      "playtime": "10:00~18:00",
       "fee": "무료",
       "sponsor": "과학기술정보통신부 / 한국과학창의재단",
       "program": "- 주요 프로그램 : AI시대 과학영재교육 관련 전문 강연 및 토론 프로그램 / 과학 기술 전시 / 과학 체험존 / 과학 진로 탐색존\n- 부대 행사 및 프로그램 : 스탬프 투어 등"
@@ -30866,12 +30901,12 @@
       "endDate": "2027-01-31",
       "sido": "강원",
       "sigungu": "화천군",
-      "address": "강원특별자치도 화천군 화천읍 산천어길 137",
+      "address": "강원특별자치도 화천군 화천읍 산천어길 79 메인 축제장 - 화천천",
       "image": "https://tong.visitkorea.or.kr/cms/resource/46/4071246_image2_1.jpg",
       "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/46/4071246_image3_1.jpg",
       "tel": "1688-3005",
       "homepage": "https://www.narafestival.com",
-      "overview": "*하기 축제 내용은 2026년 축제 내용으로, 2027년도 축제 내용은 업데이트 중에 있습니다*강원특별자치도 화천에서 열리는 얼음나라화천 산천어축제는 2011년 미국 CNN이 선정한 '겨울의 7대 불가사의' 중 하나로 꼽힌 이색 겨울축제다. 물 맑기로 유명한 화천천이 꽁꽁 얼어붙는 매년 1월에 축제가 열리며 얼음낚시, 맨손잡기 등으로 계곡의 여왕이라고 불리는 산천어를 잡는 체험을 할 수 있다. 산천어 얼음낚시의 손맛은 물론 바로 회나 구이로 맛있게 먹을 수 있고 낚시 외에도 얼음썰매, 눈썰매, 봅슬레이 등의 다양한 겨울놀이가 펼쳐져 매년 100만명 이상이 방문하고 있다.",
+      "overview": "*하기 축제 먹거리 내용은 2026년 축제 내용으로, 2027년도 축제 먹거리 내용은 업데이트 중에 있습니다*강원특별자치도 화천에서 열리는 얼음나라화천 산천어축제는 2011년 미국 CNN이 선정한 '겨울의 7대 불가사의' 중 하나로 꼽힌 이색 겨울축제다. 물 맑기로 유명한 화천천이 꽁꽁 얼어붙는 매년 1월에 축제가 열리며 얼음낚시, 맨손잡기 등으로 계곡의 여왕이라고 불리는 산천어를 잡는 체험을 할 수 있다. 산천어 얼음낚시의 손맛은 물론 바로 회나 구이로 맛있게 먹을 수 있고 낚시 외에도 얼음썰매, 눈썰매, 봅슬레이 등의 다양한 겨울놀이가 펼쳐져 매년 100만명 이상이 방문하고 있다. 2027년 1월 9일부터 31일까지 열리는 이번 2027 얼음나라화천 산천어축제에서는 산천어 코타, 핀란드 사우나 등 북유럽 감성의 체험 콘텐츠도 새롭게 선보인다. 축제에 앞서 2026년 12월 26일에는 선등거리 점등식과 함께 세계 최대 실내얼음조각광장이 문을 열어 축제 분위기를 미리 느낄 수 있다.",
       "tags": [
         "먹거리",
         "꽃/자연",
@@ -30880,25 +30915,25 @@
       "months": [
         "2027-01"
       ],
-      "lng": 127.7098811689,
-      "lat": 38.1126243028,
-      "modifiedTime": "20260618130324",
-      "place": "강원도 화천군 화천읍 일원",
-      "playtime": "9:00 ~ 18:00 (밤낚시 18:00 ~ 21:00)",
-      "fee": "유료 (자세한 사항은 홈페이지 참조.)",
-      "sponsor": "화천군, 재단법인나라",
-      "program": "산천어 체험 : 얼음낚시(현장/예약), 맨손잡기, 루어낚시\n눈/얼음 체험 : 눈썰매, 얼음썰매, 하늘가르기, 얼곰이성 미끄럼틀, 얼음축구, 컬링, 피겨 스케이트, 빙판 버블슈트\n문화/이벤트 : 축제 여는 마당, 화천 복불복 이벤트, 얼음나라 방송국, 호국이 체험존, 화천 관광 홍보관 등\n편의/안전 : 종합안내센터, 낚시 가이드, 몸녹임/유아쉼터, 이동 도우미, 의료 센터, 재난구조대, 화천소방서 등\n먹거리/살거리 : 산천어식당, 산천어 회센터/구이터, 향토주전부리장, 농특산물 판매점, 기념품 판매점 등\n연계 행사 및 관광지 : 선등거리 페스티벌, 세계 최대 실내 얼음조각광장, 화천 산천어 파크골프장, 산타우체국 한국 본점, 백암산 케이블카 등",
+      "lng": 127.7115939273,
+      "lat": 38.1087286117,
+      "modifiedTime": "20261204112534",
+      "place": "메인 축제장 - 화천천",
+      "playtime": "09:00~18:00 (밤낚시 18:00~21:00)",
+      "fee": "유료 (자세한 사항은 홈페이지 참조)",
+      "sponsor": "화천군, 재단법인 나라",
+      "program": "1. 산천어 체험\n- 얼음낚시(현장/예약), 맨손잡기, 루어낚시\n\n2. 눈/얼음 체험\n- 얼곰이성, 세계얼음썰매, 눈썰매, 피겨 스케이트, 얼음축구, 얼음볼링, 아이스 파크골프, 아이스 RC카, 아이스 봅슬레이, 스노우 펀파크, 산천어 코타, 겨울문화촌, 핀란드 사우나, 하늘가르기, 산천어 레일바이크\n\n3. 문화/이벤트\n- 축제 여는 마당, 밤낚시 최대어 이벤트, 산타의 휴가, 얼곰이의 산책, 얼음나라 방송국, 천사의 날, 호국이의 날, 조경철 천문대 홍보관, 에티오피아 카페, 산천어 품바 공연, 산천어축제 역사거리, 화천 영수증 이벤트, 산천어 모바일 미니게임, 글로벌 테마 포토존, 닫는 마당(폐막식)\n\n4. 편의/안전\n- 종합안내센터, 낚시 가이드, 몸녹임/유아쉼터, 이동 도우미, 축제장 내부 셔틀, 의료 센터, 재난구조대, 화천소방서 등\n\n5. 먹거리/살거리\n- 산천어식당, 산천어 회센터/구이터, 향토주전부리장, 농특산물 판매점, 기념품 판매점, 축제 공식 먹거리존, 화천 8대 농특산품 홍보관, 화천 축산 구이터, 산천어 굿즈뽑기 등\n\n6. 연계 행사 및 관광지\n- 선등거리 페스티벌, 세계 최대 실내 얼음조각광장, 화천 산천어 파크골프장, 산타우체국 한국 본점, 백암산 케이블카, 5개읍면 미니 선등거리 등(세계 최대 실내 얼음조각광장 2026. 12. 26. 개장)",
       "photos": [
+        "https://tong.visitkorea.or.kr/cms/resource/48/4071248_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/36/4185336_image2_1.png",
+        "https://tong.visitkorea.or.kr/cms/resource/47/4071247_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/45/4071245_image2_1.jpg",
         "https://tong.visitkorea.or.kr/cms/resource/83/3064883_image2_1.png",
+        "https://tong.visitkorea.or.kr/cms/resource/00/3064900_image2_1.png",
         "https://tong.visitkorea.or.kr/cms/resource/84/3064884_image2_1.png",
         "https://tong.visitkorea.or.kr/cms/resource/88/3064888_image2_1.png",
         "https://tong.visitkorea.or.kr/cms/resource/89/3064889_image2_1.png",
-        "https://tong.visitkorea.or.kr/cms/resource/90/3064890_image2_1.png",
-        "https://tong.visitkorea.or.kr/cms/resource/00/3064900_image2_1.png",
-        "https://tong.visitkorea.or.kr/cms/resource/28/3588828_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/45/4071245_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/47/4071247_image2_1.JPG",
-        "https://tong.visitkorea.or.kr/cms/resource/48/4071248_image2_1.JPG"
+        "https://tong.visitkorea.or.kr/cms/resource/90/3064890_image2_1.png"
       ]
     },
     {
@@ -31035,7 +31070,7 @@
       ],
       "lng": 127.7754693922,
       "lat": 36.1737921533,
-      "modifiedTime": "20261202172536",
+      "modifiedTime": "20261204093809",
       "place": "영동천 하상주차장 일원",
       "playtime": "10:00~18:00",
       "fee": "무료",
@@ -31043,7 +31078,7 @@
       "program": "1. 메인프로그램\n- 곶감 및 농특산물 판매장 운영, 개막식 및 지역 상생 콘서트, 유튜버 ''슈뻘맨'' 공연, 폐막식\n2. 부대프로그램\n- 구이존 운영, 감및 놀이터, 디저트카페 및 쉼터, 대형 눈썰매장\n3. 소비자 참여 프로그램\n- 곶감 노래방, 참여형 레크레이션, 감빛 패스 스템프 투어\n4. 기타 내용\n- 영동군 명소 사진 전시, 농기계 전시, 푸드트럭 입점 등",
       "photos": [
         "https://tong.visitkorea.or.kr/cms/resource/35/4184335_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/37/4184337_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/79/4185379_image2_1.jpg",
         "https://tong.visitkorea.or.kr/cms/resource/34/4184334_image2_1.JPG",
         "https://tong.visitkorea.or.kr/cms/resource/36/4184336_image2_1.JPG",
         "https://tong.visitkorea.or.kr/cms/resource/32/4184332_image2_1.JPG",
