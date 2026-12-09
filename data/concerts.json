@@ -1,10 +1,10 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-08T06:24:36.263Z",
-    "rangeStart": "2026-12-08",
-    "rangeEnd": "2027-12-08",
-    "count": 2742,
-    "detailCount": 2742,
+    "fetchedAt": "2026-12-09T04:02:16.402Z",
+    "rangeStart": "2026-12-09",
+    "rangeEnd": "2027-12-09",
+    "count": 2731,
+    "detailCount": 2731,
     "source": "예술경영지원센터 공연예술통합전산망(KOPIS)"
   },
   "concerts": [
@@ -1184,7 +1184,7 @@
       "startDate": "2024-01-03",
       "endDate": "2026-12-31",
       "genre": "뮤지컬",
-      "venue": "JTN 아트홀(구. 대학로예술마당) (2관)",
+      "venue": "JTN 아트홀(구. 대학로예술마당)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF233263_240102_124103.jpg",
       "openRun": true,
@@ -5229,7 +5229,7 @@
       "startDate": "2026-09-11",
       "endDate": "2026-12-13",
       "genre": "연극",
-      "venue": "우리소극장 [의정부] (우리소극장 [의정부])",
+      "venue": "우리소극장 [의정부]",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF299844_260901_135824.png",
       "openRun": false,
@@ -6086,7 +6086,7 @@
       "startDate": "2026-10-22",
       "endDate": "2026-12-31",
       "genre": "연극",
-      "venue": "대흥씨어터 (대흥씨어터)",
+      "venue": "대흥씨어터",
       "sido": "대전",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304050_261021_145941.jpg",
       "openRun": true,
@@ -9338,7 +9338,7 @@
       "startDate": "2026-12-02",
       "endDate": "2026-12-31",
       "genre": "서커스/마술",
-      "venue": "e편한세상시티부평역오피스텔 (102동 1017호 )",
+      "venue": "e편한세상시티부평역오피스텔",
       "sido": "인천",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308452_261208_111223.png",
       "openRun": false,
@@ -10235,37 +10235,6 @@
       "updatedAt": "2026-11-02 15:00:03.100972"
     },
     {
-      "id": "PF306974",
-      "title": "산타와 루돌프 [인천 서해]",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-08",
-      "genre": "뮤지컬",
-      "venue": "아띠홀",
-      "sido": "인천",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306974_261119_135102.png",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "runtime": "55분",
-      "ageLimit": "전체 관람가",
-      "price": "전석 22,900원",
-      "timeGuide": "화요일(11:00), 토요일 ~ 일요일(13:00,15:00)",
-      "producer": "극단 종이비행기",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306974_202611190151028651.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306974_202611190151028570.png"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/12/bizes/1502964"
-        }
-      ],
-      "updatedAt": "2026-11-19 18:00:03.032953"
-    },
-    {
       "id": "PF307466",
       "title": "스크루지: 크리스마스 캐롤 [인천]",
       "startDate": "2026-12-05",
@@ -10692,36 +10661,6 @@
       "updatedAt": "2026-11-09 18:00:03.153048"
     },
     {
-      "id": "PF308366",
-      "title": "서울 한국춤 페스티벌 (舞’ve SEOUL: 서울, 춤추다)",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-08",
-      "genre": "무용(서양/한국무용)",
-      "venue": "서울남산국악당 (크라운해태홀)",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308366_261207_144930.jpg",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "엄정아, 김채린, 김진성, 심지윤, 박기량, 유영수, 이소정 등",
-      "runtime": "1시간",
-      "ageLimit": "만 5세 이상",
-      "price": "전석무료",
-      "timeGuide": "월요일(14:00,19:00), 화요일(19:30)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308366_202612070249305600.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "서울남산국악당",
-          "url": "http://nstt.moonhwain.kr/rsvc/rsv_pm.html?b_id=nstt&p_idx=736"
-        }
-      ],
-      "updatedAt": "2026-12-07 15:00:03.077844"
-    },
-    {
       "id": "PF306826",
       "title": "혜화동1번지 동인 페스티벌, 지역 대축제: 푸른 눈의 고고학자는 왜 연극실험실 혜화동1번지 변기 위에 앉아 있는가?",
       "startDate": "2026-12-07",
@@ -10752,40 +10691,6 @@
         }
       ],
       "updatedAt": "2026-11-18 15:00:03.110891"
-    },
-    {
-      "id": "PF308187",
-      "title": "강은실 바이올린 독주회",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "금호아트홀 연세",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308187_261204_113257.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "강은실, 방인주",
-      "runtime": "1시간 10분",
-      "ageLimit": "만 5세 이상",
-      "price": "전석 20,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "지비지뮤직(gbg music)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308187_202612041132572273.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308187_202612041132572232.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308187_202612041132571681.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308187_202612041132571280.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016929"
-        }
-      ],
-      "updatedAt": "2026-12-04 15:00:03.078059"
     },
     {
       "id": "PF305949",
@@ -10820,73 +10725,6 @@
       "updatedAt": "2026-11-10 15:00:03.058793"
     },
     {
-      "id": "PF307538",
-      "title": "구소현 피아노 독주회 [전남광주]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "전남광주통합특별시 예술의전당 (구. 광주예술의전당)",
-      "sido": "전남",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307538_261126_134704.jpg",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "구소현",
-      "runtime": "1시간 30분",
-      "ageLimit": "8세 이상",
-      "price": "전석 10,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "(주)예나엔터테인먼트",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307538_202611260147046990.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "NHN티켓링크",
-          "url": "http://www.ticketlink.co.kr/product/67306"
-        }
-      ],
-      "updatedAt": "2026-11-26 15:00:03.018671"
-    },
-    {
-      "id": "PF295970",
-      "title": "국립합창단, 한국 가곡의 모든 것",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "국립극장",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF295970_260713_160621.jpg",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "민인기, 강혜정, 강형규 등",
-      "crew": "민인기 등",
-      "runtime": "1시간 25분",
-      "ageLimit": "만 7세 이상",
-      "price": "R석 40,000원, S석 30,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "(재)국립합창단",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF295970_202607130415145100.gif"
-      ],
-      "tickets": [
-        {
-          "name": "국립극장",
-          "url": "https://www.ntok.go.kr/ntok/pm/prfmng/performanceDetail.do?mi=21008&perfId=267154"
-        },
-        {
-          "name": "놀유니버스",
-          "url": "https://tickets.interpark.com/goods/26008831"
-        }
-      ],
-      "updatedAt": "2026-10-22 18:00:00.064361"
-    },
-    {
       "id": "PF304015",
       "title": "귀여운 올렌카",
       "startDate": "2026-12-08",
@@ -10918,288 +10756,6 @@
         }
       ],
       "updatedAt": "2026-10-21 15:00:00.109681"
-    },
-    {
-      "id": "PF305655",
-      "title": "기업인을 위한 서경 송년음악회",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "복합",
-      "venue": "세종문화회관",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305655_261106_113510.png",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "김태우, 류성규, 한아름, 손준호 등",
-      "runtime": "2시간",
-      "ageLimit": "만 6세 이상",
-      "price": "전석무료",
-      "timeGuide": "화요일(19:30)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305655_202611061135108770.png"
-      ],
-      "tickets": [
-        {
-          "name": "세종문화회관",
-          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37837&menuNo=200320"
-        }
-      ],
-      "updatedAt": "2026-11-06 15:00:03.112494"
-    },
-    {
-      "id": "PF307033",
-      "title": "기웅아재와 김민제색소폰앙상블이 함께하는 송년음악 토크콘서트: 올해도 수고하셨습니다! [대구]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "어울아트센터(구. 대구북구문예회관)",
-      "sido": "대구",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307033_261120_103847.jpg",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "김민재, 김상욱, 김영선, 김영표, 김재주, 배기해, 양명채 등",
-      "runtime": "1시간 30분",
-      "ageLimit": "전체 관람가",
-      "price": "전석 20,000원",
-      "timeGuide": "화요일(18:30)",
-      "producer": "이즈기획",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307033_202612010432401290.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/12/bizes/1791029"
-        },
-        {
-          "name": "예스24",
-          "url": "https://ticket.yes24.com/Perf/61237"
-        }
-      ],
-      "updatedAt": "2026-12-02 11:43:49"
-    },
-    {
-      "id": "PF307757",
-      "title": "김상준, 조일하 정년 기념 기획공연: 정년퇴임 기념연주회",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "한국음악(국악)",
-      "venue": "국립국악원",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307757_261130_131148.jpg",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "조일하, 김상준, 박장원, 윤형욱, 고보석, 홍석복, 신현식 등",
-      "crew": "김상준, 조일하 등",
-      "runtime": "1시간 30분",
-      "ageLimit": "7세 이상",
-      "price": "전석무료",
-      "timeGuide": "화요일(19:30)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307757_202611300111480760.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "국립국악원",
-          "url": "https://www.gugak.go.kr/site/program/performance/detail?menuid=001001001001&performance_id=397661"
-        }
-      ],
-      "updatedAt": "2026-11-30 15:00:03.093967"
-    },
-    {
-      "id": "PF307762",
-      "title": "김소연 피아노 리사이틀: 모차르트 피아노 솔로 전곡 시리즈 Ⅵ",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "꿈의숲아트센터",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307762_261130_132030.png",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "김소연",
-      "runtime": "1시간 30분",
-      "ageLimit": "7세 이상",
-      "price": "전석무료",
-      "timeGuide": "화요일(11:00)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307762_202611300120310201.png",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307762_202611300120309970.png"
-      ],
-      "tickets": [
-        {
-          "name": "세종문화회관",
-          "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37887&menuNo=1200007"
-        }
-      ],
-      "updatedAt": "2026-11-30 15:00:03.093967"
-    },
-    {
-      "id": "PF305061",
-      "title": "김영중 바이올린 독주회",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "세종문화회관",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305061_261102_132512.png",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "김영중, 이상원",
-      "runtime": "1시간 30분",
-      "ageLimit": "만 6세 이상",
-      "price": "전석 20,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "이든예술기획(주)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305061_202611020125121840.png"
-      ],
-      "tickets": [
-        {
-          "name": "세종문화회관",
-          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37824&menuNo=200320"
-        }
-      ],
-      "updatedAt": "2026-11-02 15:00:03.100972"
-    },
-    {
-      "id": "PF307517",
-      "title": "김현철의 유쾌한 오케스트라 [장성]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "장성문화예술회관",
-      "sido": "전남",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307517_261126_121344.jpg",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "김현철, 장주훈, 박미화 등",
-      "ageLimit": "8세 이상",
-      "price": "전석 10,000원",
-      "timeGuide": "화요일(19:00)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307517_202611261213448001.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307517_202611261213447950.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "장성문화예술회관",
-          "url": "http://jsac.moonhwain.net/rsvc/rsv_pm.html?b_id=jsac&p_idx=197"
-        }
-      ],
-      "updatedAt": "2026-11-26 17:57:25"
-    },
-    {
-      "id": "PF305005",
-      "title": "넥스트 스테이지: 신은원 피아노 리사이틀",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "대주아트 엔터뮤직 2호점",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305005_261102_104427.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "신은원",
-      "runtime": "1시간 30분",
-      "ageLimit": "만 7세 이상",
-      "price": "전석 30,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "(주)스테이지 원",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305005_202611021044272710.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015715"
-        }
-      ],
-      "updatedAt": "2026-11-02 15:00:03.100972"
-    },
-    {
-      "id": "PF307424",
-      "title": "대구시립교향악단, 수험생 힐링콘서트 1 (12.08)",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "대구콘서트하우스",
-      "sido": "대구",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307424_261125_131711.png",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "류명우 등",
-      "runtime": "1시간",
-      "ageLimit": "만 7세 이상",
-      "price": "전석무료",
-      "timeGuide": "화요일(10:00)",
-      "producer": "대구문화예술회관",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307424_202611250117117460.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016560"
-        }
-      ],
-      "updatedAt": "2026-11-25 15:00:03.083677"
-    },
-    {
-      "id": "PF306794",
-      "title": "대전아트필하모닉오케스트라 기획연주회3: 황야의 오케스트라",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "대전시립연정국악원",
-      "sido": "대전",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306794_261118_124933.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "이운복, 김상균 등",
-      "runtime": "1시간 10분",
-      "ageLimit": "만 7세 이상",
-      "price": "전석 10,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "대전시립비상임예술단 (구. 대전시립예술단)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306794_202611181249336871.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306794_202611181249336830.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016645"
-        }
-      ],
-      "updatedAt": "2026-11-18 15:00:03.110891"
     },
     {
       "id": "PF305728",
@@ -11247,106 +10803,6 @@
         }
       ],
       "updatedAt": "2026-11-09 15:00:03.078038"
-    },
-    {
-      "id": "PF303317",
-      "title": "렉처콘서트 조우, 제4장 라 보엠",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "울산중구문화의전당",
-      "sido": "울산",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303317_261014_142909.jpg",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "김성민, 이지헌, 전상용, 성은혜, 한정현, 최승희",
-      "runtime": "1시간 30분",
-      "ageLimit": "만 7세 이상",
-      "price": "전석 10,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "울산광역시 중구문화의전당",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF303317_202610140229091450.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "울산중구문화의전당",
-          "url": "https://artscenter.junggu.ulsan.kr/01_Menu/01_view.do?prcValue=P0001922&searchCat1=PFMANC"
-        }
-      ],
-      "updatedAt": "2026-10-14 15:00:00.129791"
-    },
-    {
-      "id": "PF301114",
-      "title": "리드 테츨로프 피아노 리사이틀 [부산]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "부산콘서트홀",
-      "sido": "부산",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF301114_260916_155548.jpg",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "리드 테츨로프",
-      "runtime": "1시간 50분",
-      "ageLimit": "만 7세 이상",
-      "price": "R석 30,000원, S석 20,000원",
-      "timeGuide": "화요일(19:30)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF301114_202609160355482740.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "https://nol.yanolja.com/ticket/products/26013293"
-        },
-        {
-          "name": "부산콘서트홀",
-          "url": "https://classicbusan.busan.go.kr/product/performance/253319"
-        }
-      ],
-      "updatedAt": "2026-09-17 13:25:46"
-    },
-    {
-      "id": "PF295827",
-      "title": "모닝콘서트, 홍대광의 하얀 겨울콘서트: 잘됐으면 좋겠다 [창원] (12월)",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "대중음악",
-      "venue": "성산아트홀",
-      "sido": "경남",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF295827_260710_150415.jpg",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "홍대광",
-      "runtime": "1시간",
-      "ageLimit": "만 7세 이상",
-      "price": "전석 20,000원",
-      "timeGuide": "화요일(11:00)",
-      "producer": "(재)창원문화재단",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF295827_202607100304158340.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/12/bizes/1694523"
-        },
-        {
-          "name": "예스24",
-          "url": "https://ticket.yes24.com/Perf/59230"
-        }
-      ],
-      "updatedAt": "2026-07-13 12:49:22"
     },
     {
       "id": "PF305577",
@@ -11414,36 +10870,6 @@
       "updatedAt": "2026-12-02 18:00:03.055644"
     },
     {
-      "id": "PF306318",
-      "title": "빨간코 루돌프와 산타클로스 [제주]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "뮤지컬",
-      "venue": "제주문예회관",
-      "sido": "제주",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306318_261113_095940.jpg",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "runtime": "1시간",
-      "ageLimit": "전체 관람가",
-      "price": "전석 30,000원",
-      "timeGuide": "화요일(10:10,11:20)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306318_202611130959409721.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306318_202611130959409640.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/12/bizes/1770365"
-        }
-      ],
-      "updatedAt": "2026-11-13 15:00:03.532917"
-    },
-    {
       "id": "PF306720",
       "title": "사랑의온도 [대학로]",
       "startDate": "2026-12-08",
@@ -11474,129 +10900,6 @@
         }
       ],
       "updatedAt": "2026-11-17 15:00:03.079705"
-    },
-    {
-      "id": "PF307965",
-      "title": "삼국유사교육문화회관 송년콘서트 [군위]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "대중음악",
-      "venue": "군위 삼국유사교육문화회관",
-      "sido": "대구",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307965_261202_105532.jpg",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "최은찬, 빈예서, 김수찬",
-      "runtime": "1시간 20분",
-      "ageLimit": "만 7세 이상",
-      "price": "1층석 30,000원, 2층석 20,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "군위군 시설관리사업소",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307965_202612021055328390.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "NHN티켓링크",
-          "url": "http://www.ticketlink.co.kr/product/67351"
-        }
-      ],
-      "updatedAt": "2026-12-02 15:00:03.111332"
-    },
-    {
-      "id": "PF306710",
-      "title": "서울숲 씨어터: 젊은 연출가 시리즈, 구의 집: 갈월동 98번지",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "연극",
-      "venue": "더 서울라이티움 (갤러리아포레)",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306710_261117_140559.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "crew": "강기둥, 장태순, 김종석 등",
-      "runtime": "1시간 30분",
-      "ageLimit": "만 13세 이상",
-      "price": "R석 10,000원",
-      "timeGuide": "화요일(16:30,20:00)",
-      "producer": "할리퀸크리에이션즈(주), 할리퀸크리에이션즈(주)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306710_202611170205599950.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016540"
-        }
-      ],
-      "updatedAt": "2026-11-17 15:00:03.079705"
-    },
-    {
-      "id": "PF306934",
-      "title": "세레나데 [부산 영도]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "뮤지컬",
-      "venue": "영도문화예술회관",
-      "sido": "부산",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306934_261119_105118.jpg",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "runtime": "1시간 30분",
-      "ageLimit": "만 7세 이상",
-      "price": "전석무료",
-      "timeGuide": "화요일(19:30)",
-      "producer": "영도문화예술회관",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306934_202611191051186220.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "영도문화예술회관",
-          "url": "https://yeongdo.moonhwain.net:451/rsvc/rsv_pm.html?b_id=yeongdo&p_idx=278"
-        }
-      ],
-      "updatedAt": "2026-11-19 15:00:03.237592"
-    },
-    {
-      "id": "PF307692",
-      "title": "소프라노 정예원 귀국 독창회",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "영산아트홀",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307692_261127_145424.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "정예원, 문지영",
-      "runtime": "1시간 30분",
-      "ageLimit": "8세 이상",
-      "price": "전석 20,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "예인예술기획",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307692_202611270254248910.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015806"
-        }
-      ],
-      "updatedAt": "2026-11-27 15:00:03.073252"
     },
     {
       "id": "PF305968",
@@ -11638,197 +10941,6 @@
         }
       ],
       "updatedAt": "2026-11-10 15:00:03.058793"
-    },
-    {
-      "id": "PF299778",
-      "title": "슬로우다이브 내한 공연",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "대중음악",
-      "venue": "KBS스포츠월드(아레나)",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF299778_260831_160438.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "닐 할스테드, 크리스티안 새빌, 레이첼 고스웰, 닉 채플린, 사이먼 스콧",
-      "ageLimit": "만 12세 이상",
-      "price": "P석 143,000원, R석 132,000원, 스탠딩 132,000원",
-      "timeGuide": "화요일(20:00)",
-      "producer": "(주)라이브네이션코리아",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF299778_202608310404386200.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26012276"
-        }
-      ],
-      "updatedAt": "2026-08-31 18:00:00.023552"
-    },
-    {
-      "id": "PF306444",
-      "title": "악당광칠의 매우 춰라! [하동]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "한국음악(국악)",
-      "venue": "하동문화예술회관",
-      "sido": "경남",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306444_261127_161808.png",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "runtime": "1시간 10분",
-      "ageLimit": "만 5세 이상",
-      "price": "전석 10,000원",
-      "timeGuide": "화요일(19:00)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306444_202611270418087470.png"
-      ],
-      "tickets": [
-        {
-          "name": "하동문화예술회관",
-          "url": "http://hdac.moonhwain.kr/rsvc/rsv_pm.html?b_id=hdac&p_idx=35"
-        }
-      ],
-      "updatedAt": "2026-11-27 18:00:03.195837"
-    },
-    {
-      "id": "PF301003",
-      "title": "알버트 카노 스미트 피아노 리사이틀 [서울]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "일신홀",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF301003_260915_144314.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "알버트 카노 스미트",
-      "runtime": "1시간 40분",
-      "ageLimit": "만 7세 이상",
-      "price": "전석 30,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "아이씨엠매니지먼트코리아(주)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF301003_202609150243142610.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26011076"
-        }
-      ],
-      "updatedAt": "2026-09-15 15:00:00.072101"
-    },
-    {
-      "id": "PF307685",
-      "title": "에델현악사중주단 정기연주회: 죽음을 바라보는 세가지 시선 [김해]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "김해서부문화센터",
-      "sido": "경남",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307685_261127_143341.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "정진경, 손혜림, 강수이, 김혜지",
-      "runtime": "1시간 40분",
-      "ageLimit": "8세 이상",
-      "price": "전석 20,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "에델현악사중주단",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307685_202611270233413764.png",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307685_202611270233413493.png",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307685_202611270233413152.png",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307685_202611270233412961.png",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307685_202611270233412670.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016950"
-        }
-      ],
-      "updatedAt": "2026-11-27 15:00:03.073252"
-    },
-    {
-      "id": "PF306684",
-      "title": "에코와 멜로디의 애니멀 심포니 [화성]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "뮤지컬",
-      "venue": "화성아트홀",
-      "sido": "경기",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306684_261117_130012.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "민은경, 윤도영, 조혜민, 김송은, 차재호, 이동근, 정하나 등",
-      "runtime": "1시간",
-      "ageLimit": "36개월 이상",
-      "price": "전석 20,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "(주) 일상의클래식",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306684_202611230454105880.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016510"
-        }
-      ],
-      "updatedAt": "2026-11-23 18:00:03.090735"
-    },
-    {
-      "id": "PF306782",
-      "title": "오르디앙상블 연주시리즈 ⅩⅡ. 세계최초 오르간 & 40인조 오케스트라 말러 프로젝트: 말러 심포니 NO.5 [부천]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "부천아트센터",
-      "sido": "경기",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306782_261118_111809.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "백향민, 유선경, 주홍진, 김태훈, 박건우, 이현옥, 김현준 등",
-      "runtime": "1시간 15분",
-      "ageLimit": "만 7세 이상",
-      "price": "전석 20,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "(주)클래식아츠",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306782_202611181118098690.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016230"
-        },
-        {
-          "name": "부천아트센터",
-          "url": "https://www.bac.or.kr/product/ko/performance/253581"
-        }
-      ],
-      "updatedAt": "2026-11-18 15:00:03.110891"
     },
     {
       "id": "PF304963",
@@ -11912,162 +11024,35 @@
       "updatedAt": "2026-11-19 15:00:03.237592"
     },
     {
-      "id": "PF304114",
-      "title": "제18회 베하필하모닉 오케스트라 송년 콘서트 [인천]",
+      "id": "PF308293",
+      "title": "제7회 미라클보이스앙상블 정기연주회",
       "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
+      "endDate": "2026-12-09",
       "genre": "서양음악(클래식)",
-      "venue": "아트센터 인천",
-      "sido": "인천",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304114_261022_104747.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "정희선, 양준모, 오신영, 김현지, 김한성, 서경규 등",
-      "crew": "김봉미",
-      "runtime": "1시간 50분",
-      "ageLimit": "만 7세 이상",
-      "price": "R석 150,000원, S석 100,000원, A석 70,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "리드예술기획",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304114_202610221047476951.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304114_202610221047476670.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014612"
-        }
-      ],
-      "updatedAt": "2026-10-22 15:00:00.152835"
-    },
-    {
-      "id": "PF306664",
-      "title": "제202회 창원시립합창단 정기연주회: 헨델 오라토리오, 메시아",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "성산아트홀",
-      "sido": "경남",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306664_261117_105416.png",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "임한귀, 박미자, 김미순, 김효종, 염경묵",
-      "crew": "임한귀 등",
-      "runtime": "1시간 30분",
-      "ageLimit": "만 7세 이상",
-      "price": "1층석 5,000원, 2층석 3,000원",
-      "timeGuide": "화요일(19:30)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306664_202611171054169560.png"
-      ],
-      "tickets": [
-        {
-          "name": "창원시립예술단",
-          "url": "http://cwart.moonhwain.kr/rsvc/rsv_pm.html?b_id=cwart&p_idx=70"
-        }
-      ],
-      "updatedAt": "2026-11-17 15:00:03.079705"
-    },
-    {
-      "id": "PF306374",
-      "title": "제25회 광산구립합창단 정기연주회",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "광산문화예술회관",
-      "sido": "전남",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306374_261113_141235.png",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "김세호, 현대명, 이가민, 박효선, 이지선, 조가완, 김기수 등",
-      "runtime": "1시간 30분",
-      "ageLimit": "만 5세 이상",
-      "price": "전석무료",
-      "timeGuide": "화요일(19:30)",
-      "producer": "광산구청, 광산문화예술회관",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306374_202611130212351570.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "NHN티켓링크",
-          "url": "http://www.ticketlink.co.kr/product/66874"
-        }
-      ],
-      "updatedAt": "2026-11-13 15:00:03.532917"
-    },
-    {
-      "id": "PF307819",
-      "title": "제90회 한국예술종합학교 크누아심포니오케스트라 정기연주회",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "롯데콘서트홀",
+      "venue": "광림아트센터 (장천홀)",
       "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307819_261130_152951.jpg",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308293_261207_114746.jpg",
       "openRun": false,
       "state": "공연중",
       "months": [
         "2026-12"
       ],
-      "cast": "정치용 등",
-      "runtime": "1시간 25분",
-      "ageLimit": "8세 이상",
-      "price": "전석무료",
-      "timeGuide": "화요일(19:30)",
+      "cast": "윤혁진 등",
+      "runtime": "1시간 50분",
+      "ageLimit": "7세 이상",
+      "price": "R석 100,000원, S석 70,000원, A석 50,000원, B석 30,000원",
+      "timeGuide": "목요일 ~ 금요일(19:30)",
+      "producer": "현대문화기획",
       "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307819_202611300329511340.jpg"
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308293_202612071147464310.jpg"
       ],
       "tickets": [
         {
-          "name": "롯데콘서트홀",
-          "url": "https://www.lotteconcerthall.com/product/performance/261299"
+          "name": "예스24",
+          "url": "https://ticket.yes24.com/Perf/61282"
         }
       ],
-      "updatedAt": "2026-11-30 18:00:03.103222"
-    },
-    {
-      "id": "PF308158",
-      "title": "제9회 동천 정기음악회",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "복합",
-      "venue": "대구학생문화센터",
-      "sido": "대구",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308158_261203_152212.png",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "crew": "김우근, 박소연, 양지안 등",
-      "runtime": "1시간 30분",
-      "ageLimit": "만 5세 이상",
-      "price": "전석무료",
-      "timeGuide": "화요일(18:30)",
-      "producer": "대구동천초등학교",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308158_202612030322123232.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308158_202612030322123091.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308158_202612030322122980.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "NHN티켓링크",
-          "url": "http://www.ticketlink.co.kr/product/67347"
-        }
-      ],
-      "updatedAt": "2026-12-03 18:00:03.083506"
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF304551",
@@ -12141,193 +11126,6 @@
       "updatedAt": "2026-11-25 15:00:03.083677"
     },
     {
-      "id": "PF307210",
-      "title": "철현금은 국악기다 시리즈2: 긴산조",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "한국음악(국악)",
-      "venue": "국립국악원",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307210_261125_172910.png",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "한솔잎, 이태백",
-      "crew": "엄한별, 양희진, 이서 등",
-      "runtime": "1시간",
-      "ageLimit": "7세 이상",
-      "price": "전석무료",
-      "timeGuide": "화요일(19:30)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307210_202611250529108940.png"
-      ],
-      "tickets": [
-        {
-          "name": "국립국악원",
-          "url": "https://www.gugak.go.kr/site/program/performance/detail?menuid=001001001001&performance_id=37958"
-        }
-      ],
-      "updatedAt": "2026-11-25 18:00:03.055993"
-    },
-    {
-      "id": "PF305770",
-      "title": "최유리 서영빈 피아노 듀오 리사이틀",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "예술의전당 [서울]",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305770_261109_134118.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "최유리, 서영빈",
-      "runtime": "1시간 30분",
-      "ageLimit": "만 7세 이상",
-      "price": "전석 20,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "이든예술기획(주)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305770_202611090141182280.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016024"
-        }
-      ],
-      "updatedAt": "2026-11-09 15:00:03.078038"
-    },
-    {
-      "id": "PF307756",
-      "title": "충주시립택견단 송년기획공연: 그 판: 다시 돌아온 기억",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "한국음악(국악)",
-      "venue": "충주시문화회관",
-      "sido": "충북",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307756_261130_130807.jpg",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "runtime": "1시간",
-      "ageLimit": "전체 관람가",
-      "price": "전석무료",
-      "timeGuide": "화요일(19:30)",
-      "producer": "충주시립택견단",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307756_202611300108075910.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "충주시문화회관",
-          "url": "http://cjac.moonhwain.net/rsvc/rsv_pm.html?b_id=cjac&p_idx=255"
-        }
-      ],
-      "updatedAt": "2026-11-30 15:00:03.093967"
-    },
-    {
-      "id": "PF304651",
-      "title": "코리안챔버오케스트라 송년음악회",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "예술의전당 [서울]",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304651_261028_105506.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "최희준, 커슨 리옹, 홍혜란 등",
-      "crew": "김민",
-      "runtime": "2시간",
-      "ageLimit": "만 7세 이상",
-      "price": "R석 100,000원, S석 80,000원, A석 50,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "(사)코리안챔버오케스트라(구. 서울바로크합주단)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304651_202610281055063110.gif"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015487"
-        }
-      ],
-      "updatedAt": "2026-10-28 15:00:00.112248"
-    },
-    {
-      "id": "PF305701",
-      "title": "클래식 오아시스, 인터미션: #선물 [대구]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "대구콘서트하우스",
-      "sido": "대구",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305701_261109_104549.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "이진하, 정성욱, 이희수, 양재관, 황요한, 박재오, 우정훈",
-      "runtime": "1시간",
-      "ageLimit": "만 7세 이상",
-      "price": "전석 5,000원",
-      "timeGuide": "화요일(14:00)",
-      "producer": "대구콘서트하우스",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305701_202611091045491131.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305701_202611091045491060.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014388"
-        }
-      ],
-      "updatedAt": "2026-11-09 15:00:03.078038"
-    },
-    {
-      "id": "PF300631",
-      "title": "클래식 온: 포핸즈 오딧세이 [대구]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "대구콘서트하우스",
-      "sido": "대구",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF300631_260910_144124.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "장남부, 권주희, 정지교, 장태화, 최훈락",
-      "runtime": "1시간 30분",
-      "ageLimit": "만 7세 이상",
-      "price": "전석 10,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "대구콘서트하우스",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF300631_202609100241243190.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009317"
-        }
-      ],
-      "updatedAt": "2026-09-10 15:00:00.08251"
-    },
-    {
       "id": "PF307855",
       "title": "파온 [대학로]",
       "startDate": "2026-12-08",
@@ -12359,37 +11157,6 @@
         }
       ],
       "updatedAt": "2026-11-30 18:40:36"
-    },
-    {
-      "id": "PF306143",
-      "title": "피아니스트 노유리의 Pianism Ⅱ",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "예술의전당 [서울]",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306143_261111_153236.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "노유리",
-      "runtime": "1시간 30분",
-      "ageLimit": "만 7세 이상",
-      "price": "전석 20,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "지클레프",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306143_202611110332364050.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016221"
-        }
-      ],
-      "updatedAt": "2026-11-11 18:00:03.074637"
     },
     {
       "id": "PF305019",
@@ -12430,99 +11197,6 @@
       "updatedAt": "2026-11-02 15:00:03.100972"
     },
     {
-      "id": "PF302914",
-      "title": "한국·벨기에 수교 125주년 기념음악회",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "예술의전당 [서울]",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302914_261012_125714.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "발레르 뷔르농, 문태국",
-      "runtime": "1시간 40분",
-      "ageLimit": "만 7세 이상",
-      "price": "R석 50,000원, S석 30,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "예술의전당",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF302914_202610121257149110.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014493"
-        }
-      ],
-      "updatedAt": "2026-10-12 15:00:00.095552"
-    },
-    {
-      "id": "PF305842",
-      "title": "홍승정 바이올린 리사이틀 [대전]",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "서양음악(클래식)",
-      "venue": "대전예술의전당",
-      "sido": "대전",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305842_261109_154403.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "홍승정, 유모세, 이원희",
-      "runtime": "1시간 10분",
-      "ageLimit": "만 7세 이상",
-      "price": "전석 20,000원",
-      "timeGuide": "화요일(19:30)",
-      "producer": "ALLEYA STUDIO(알레야 스튜디오)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305842_202611090344037820.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015955"
-        }
-      ],
-      "updatedAt": "2026-11-09 18:00:03.153048"
-    },
-    {
-      "id": "PF304531",
-      "title": "Chanpan autogratis World Tour In Seoul",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "genre": "대중음악",
-      "venue": "KT&G 상상마당 라이브홀 [마포]",
-      "sido": "서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304531_261026_170417.gif",
-      "openRun": false,
-      "state": "공연중",
-      "months": [
-        "2026-12"
-      ],
-      "cast": "그레이스 덤도우, 랜스 트랜, 매튜 트랜",
-      "runtime": "1시간 30분",
-      "ageLimit": "만 7세 이상",
-      "price": "VIP석 121,000원, 일반석  77,000원",
-      "timeGuide": "화요일(20:00)",
-      "producer": "(주)Master Plan Music Group(MPMG, 엠피엠지)",
-      "introImages": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304531_202610260504176590.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015368"
-        }
-      ],
-      "updatedAt": "2026-10-26 18:00:00.096362"
-    },
-    {
       "id": "PF304769",
       "title": "강정우 첼로 리사이틀 [대구]",
       "startDate": "2026-12-09",
@@ -12532,7 +11206,7 @@
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304769_261029_095443.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12562,7 +11236,7 @@
       "sido": "강원",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306846_261118_150351.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12594,7 +11268,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306926_261119_102702.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12626,7 +11300,7 @@
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307515_261126_115925.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12657,7 +11331,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305188_261103_100536.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12689,7 +11363,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307719_261130_105441.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12719,7 +11393,7 @@
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307354_261124_140755.png",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12750,7 +11424,7 @@
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303224_261013_154201.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12781,7 +11455,7 @@
       "sido": "대전",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305955_261127_163610.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12817,7 +11491,7 @@
       "sido": "부산",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306506_261116_135344.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12852,7 +11526,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306046_261111_111156.png",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12883,7 +11557,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303997_261021_132052.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12914,7 +11588,7 @@
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF301486_260921_162814.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12949,7 +11623,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306967_261119_132854.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -12979,7 +11653,7 @@
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307794_261130_143435.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13011,7 +11685,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304403_261202_110733.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12",
         "2027-01",
@@ -13046,7 +11720,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307037_261120_104513.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13078,7 +11752,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304817_261029_130809.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13109,7 +11783,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306084_261111_133625.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13139,7 +11813,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308190_261204_124001.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13171,7 +11845,7 @@
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306665_261117_105700.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13203,7 +11877,7 @@
       "sido": "전북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306905_261118_172753.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13235,7 +11909,7 @@
       "sido": "경북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307476_261125_154608.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13271,7 +11945,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308240_261204_150708.png",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13301,7 +11975,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305507_261105_103416.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12",
         "2027-01",
@@ -13339,7 +12013,7 @@
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302979_261012_151019.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13370,7 +12044,7 @@
       "sido": "부산",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF301062_260916_134426.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13405,7 +12079,7 @@
       "sido": "충남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306848_261118_151201.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13437,7 +12111,7 @@
       "sido": "전북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307996_261202_131104.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13465,11 +12139,11 @@
       "startDate": "2026-12-09",
       "endDate": "2026-12-20",
       "genre": "연극",
-      "venue": "안똔체홉극장 (안똔체홉극장)",
+      "venue": "안똔체홉극장",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308302_261207_122935.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13509,7 +12183,7 @@
       "sido": "인천",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304346_261023_153726.png",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13537,7 +12211,7 @@
       "sido": "전남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307621_261127_095955.png",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13567,7 +12241,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306074_261111_131748.png",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13597,7 +12271,7 @@
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306852_261118_152855.png",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13627,7 +12301,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304971_261030_151914.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13658,7 +12332,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305067_261102_133401.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13689,7 +12363,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306791_261118_122934.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13720,7 +12394,7 @@
       "sido": "경북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306930_261119_103913.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13752,7 +12426,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307067_261120_130142.png",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13783,7 +12457,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306963_261119_132342.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13815,7 +12489,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306504_261116_135033.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13847,7 +12521,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307795_261130_143536.png",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13879,7 +12553,7 @@
       "sido": "경북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304977_261030_153854.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13911,7 +12585,7 @@
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306771_261118_104810.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13943,7 +12617,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305029_261102_113530.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -13975,7 +12649,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307919_261201_132743.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14007,7 +12681,7 @@
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303037_261012_165734.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14038,7 +12712,7 @@
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305421_261104_121825.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14069,7 +12743,7 @@
       "sido": "경북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306681_261117_125014.png",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14098,7 +12772,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307035_261120_104313.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14129,7 +12803,7 @@
       "sido": "전남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308083_261203_105558.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14159,7 +12833,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305499_261105_101442.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12",
         "2027-01",
@@ -14195,7 +12869,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305995_261110_144454.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14227,7 +12901,7 @@
       "sido": "전남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306474_261116_122410.png",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14258,7 +12932,7 @@
       "sido": "부산",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307691_261127_144851.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14290,7 +12964,7 @@
       "sido": "전북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305462_261104_141555.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14322,7 +12996,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306247_261112_134810.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14352,7 +13026,7 @@
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303330_261014_150659.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14387,11 +13061,11 @@
       "startDate": "2026-12-09",
       "endDate": "2026-12-09",
       "genre": "대중음악",
-      "venue": "옥타바리움 라이브홀 (공연장(B1))",
+      "venue": "옥타바리움 라이브홀",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308148_261203_145519.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14420,7 +13094,7 @@
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308089_261203_110810.jpg",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14450,7 +13124,7 @@
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307367_261124_171257.png",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14479,7 +13153,7 @@
       "sido": "부산",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306832_261118_143252.gif",
       "openRun": false,
-      "state": "공연예정",
+      "state": "공연중",
       "months": [
         "2026-12"
       ],
@@ -14664,7 +13338,7 @@
       "startDate": "2026-12-10",
       "endDate": "2026-12-10",
       "genre": "서양음악(클래식)",
-      "venue": "노원문화예술회관 (대공연장)",
+      "venue": "노원문화예술회관",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308295_261207_115410.gif",
       "openRun": false,
@@ -14895,7 +13569,7 @@
       "startDate": "2026-12-10",
       "endDate": "2026-12-10",
       "genre": "서양음악(클래식)",
-      "venue": "건국대학교 새천년관 (영산 그랜드홀(구. 대공연장))",
+      "venue": "건국대학교 새천년관",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308351_261207_142037.jpg",
       "openRun": false,
@@ -14992,7 +13666,7 @@
       "startDate": "2026-12-10",
       "endDate": "2026-12-10",
       "genre": "서양음악(클래식)",
-      "venue": "롯데콘서트홀 (롯데콘서트홀)",
+      "venue": "롯데콘서트홀",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308379_261207_152036.png",
       "openRun": false,
@@ -16377,7 +15051,7 @@
       "startDate": "2026-12-10",
       "endDate": "2026-12-10",
       "genre": "서양음악(클래식)",
-      "venue": "꿈의숲아트센터 (콘서트홀)",
+      "venue": "꿈의숲아트센터",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308457_261208_111955.png",
       "openRun": false,
@@ -17108,7 +15782,7 @@
       "startDate": "2026-12-11",
       "endDate": "2026-12-12",
       "genre": "무용(서양/한국무용)",
-      "venue": "포스트극장 (포스트극장)",
+      "venue": "포스트극장",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308471_261208_124534.png",
       "openRun": false,
@@ -17527,7 +16201,7 @@
       "startDate": "2026-12-11",
       "endDate": "2026-12-11",
       "genre": "서양음악(클래식)",
-      "venue": "음악정원홀  (음악정원홀 )",
+      "venue": "음악정원홀",
       "sido": "대전",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308426_261207_174624.png",
       "openRun": false,
@@ -18102,6 +16776,42 @@
         }
       ],
       "updatedAt": "2026-10-29 15:00:00.11594"
+    },
+    {
+      "id": "PF307157",
+      "title": "리어왕 [순천]",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-12",
+      "genre": "연극",
+      "venue": "순천문화예술회관 (대극장)",
+      "sido": "전남",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307157_261208_165136.jpg",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2026-12"
+      ],
+      "cast": "서수현, 박광재, 노광흔, 이성호, 배준수, 최보희, 정회성 등",
+      "crew": "김지용, 황지선, 조세현 등",
+      "runtime": "2시간 20분",
+      "ageLimit": "8세 이상",
+      "price": "R석 10,000원",
+      "timeGuide": "금요일(19:30), 토요일(15:00)",
+      "producer": "순천시(순천시청)",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307157_202611231127373160.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "NHN티켓링크",
+          "url": "http://www.ticketlink.co.kr/product/67211"
+        },
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1784033"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF299888",
@@ -19054,7 +17764,7 @@
       "startDate": "2026-12-11",
       "endDate": "2026-12-11",
       "genre": "대중음악",
-      "venue": "재미공작소 (재미공작소)",
+      "venue": "재미공작소",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308362_261207_144212.png",
       "openRun": false,
@@ -20151,7 +18861,7 @@
       "startDate": "2026-12-11",
       "endDate": "2026-12-11",
       "genre": "서양음악(클래식)",
-      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "venue": "금호아트홀 연세",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308326_261207_133057.gif",
       "openRun": false,
@@ -20376,7 +19086,7 @@
       "startDate": "2026-12-11",
       "endDate": "2026-12-12",
       "genre": "한국음악(국악)",
-      "venue": "중앙청소년문화의집 (소공연장)",
+      "venue": "중앙청소년문화의집",
       "sido": "강원",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308152_261203_150803.jpg",
       "openRun": false,
@@ -21250,7 +19960,7 @@
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
       "genre": "서양음악(클래식)",
-      "venue": "도레미아트홀도레미스튜디오도레미앙상블 (도레미아트홀 )",
+      "venue": "도레미아트홀도레미스튜디오도레미앙상블",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308406_261207_162332.jpg",
       "openRun": false,
@@ -21643,7 +20353,7 @@
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
       "genre": "서양음악(클래식)",
-      "venue": "서울체임버홀 (서울체임버홀)",
+      "venue": "서울체임버홀",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308382_261207_152614.jpg",
       "openRun": false,
@@ -22064,7 +20774,7 @@
       "startDate": "2026-12-12",
       "endDate": "2026-12-20",
       "genre": "연극",
-      "venue": "한바탕 소극장 (한바탕 소극장)",
+      "venue": "한바탕 소극장",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308287_261207_112158.gif",
       "openRun": false,
@@ -22141,7 +20851,7 @@
       "startDate": "2026-12-12",
       "endDate": "2026-12-13",
       "genre": "연극",
-      "venue": "열혈스튜디오 (열혈스튜디오)",
+      "venue": "열혈스튜디오",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308064_261203_102121.png",
       "openRun": false,
@@ -23847,7 +22557,7 @@
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
       "genre": "서양음악(클래식)",
-      "venue": "아리스타인 아트홀 (아리스타인 아트홀(B1))",
+      "venue": "아리스타인 아트홀",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308436_261208_102623.png",
       "openRun": false,
@@ -24223,6 +22933,41 @@
       "updatedAt": "2026-11-03 15:00:03.094823"
     },
     {
+      "id": "PF302573",
+      "title": "유앤나와 함께하는 크리스마스 [성남]",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "genre": "서양음악(클래식)",
+      "venue": "비오비하우스 (비오비하우스)",
+      "sido": "경기",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302573_261006_153432.jpg",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2026-12"
+      ],
+      "cast": "구본수, 김재우, 백동현",
+      "runtime": "1시간 30분",
+      "ageLimit": "만 7세 이상",
+      "price": "전석 77,000원",
+      "timeGuide": "토요일(17:00)",
+      "producer": "유앤나",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF302573_202612080456172100.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "NHN티켓링크",
+          "url": "http://www.ticketlink.co.kr/product/66043"
+        },
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1749220"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF307546",
       "title": "유월 티-저 낭독회, 팔자구제위원회 & 나쁜 자석",
       "startDate": "2026-12-12",
@@ -24518,6 +23263,36 @@
         }
       ],
       "updatedAt": "2026-10-02 18:00:00.088619"
+    },
+    {
+      "id": "PF307456",
+      "title": "이정규 가곡발표회",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "genre": "한국음악(국악)",
+      "venue": "국립국악원 (풍류사랑방)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307456_261208_163319.png",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2026-12"
+      ],
+      "cast": "서한범, 이동규, 박용호, 하주화, 임진옥, 이창신, 강영근 등",
+      "runtime": "1시간 30분",
+      "ageLimit": "7세 이상",
+      "price": "전석무료",
+      "timeGuide": "토요일(17:00)",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307456_202612080433197570.png"
+      ],
+      "tickets": [
+        {
+          "name": "국립국악원",
+          "url": "https://www.gugak.go.kr/site/program/performance/detail?menuid=001001001001&performance_id=38429"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF306983",
@@ -26208,6 +24983,40 @@
       "updatedAt": "2026-09-10 18:00:00.092124"
     },
     {
+      "id": "PF304281",
+      "title": "파리나무십자가 소년합창단 특별초청공연 [대구]",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "genre": "서양음악(클래식)",
+      "venue": "아양아트센터 (아양홀)",
+      "sido": "대구",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304281_261023_123939.jpg",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2026-12"
+      ],
+      "runtime": "1시간 40분",
+      "ageLimit": "만 7세 이상",
+      "price": "R석 50,000원, S석 30,000원",
+      "timeGuide": "토요일(17:00)",
+      "producer": "(재) 대구광역시 동구문화재단(아양아트센터)",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304281_202610231239391190.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "NHN티켓링크",
+          "url": "http://www.ticketlink.co.kr/product/66393"
+        },
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1762558"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF307973",
       "title": "파충류 마술쇼 [서울 송파]",
       "startDate": "2026-12-12",
@@ -27567,7 +26376,7 @@
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
       "genre": "연극",
-      "venue": "스튜디오 배우수업 석촌점 (스튜디오 배우수업)",
+      "venue": "스튜디오 배우수업 석촌점",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308317_261207_131524.png",
       "openRun": false,
@@ -27597,7 +26406,7 @@
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
       "genre": "서양음악(클래식)",
-      "venue": "SC BRIGHT HALL (SC BRIGHT HALL)",
+      "venue": "SC BRIGHT HALL",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308270_261207_102634.png",
       "openRun": false,
@@ -29174,7 +27983,7 @@
       "startDate": "2026-12-13",
       "endDate": "2026-12-13",
       "genre": "서양음악(클래식)",
-      "venue": "예술의전당 [서울] (인춘아트홀)",
+      "venue": "예술의전당 [서울]",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307470_261125_151703.png",
       "openRun": false,
@@ -29244,7 +28053,7 @@
       "startDate": "2026-12-13",
       "endDate": "2026-12-13",
       "genre": "서양음악(클래식)",
-      "venue": "꿈의숲아트센터 (콘서트홀)",
+      "venue": "꿈의숲아트센터",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308442_261208_104149.png",
       "openRun": false,
@@ -30916,7 +29725,7 @@
       "startDate": "2026-12-14",
       "endDate": "2026-12-14",
       "genre": "서양음악(클래식)",
-      "venue": "일신홀 (일신홀)",
+      "venue": "일신홀",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308437_261208_102850.gif",
       "openRun": false,
@@ -31738,7 +30547,7 @@
       "startDate": "2026-12-15",
       "endDate": "2026-12-27",
       "genre": "연극",
-      "venue": "어울림소극장 [원주] (어울림소극장 [원주])",
+      "venue": "어울림소극장 [원주]",
       "sido": "강원",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308364_261208_145853.gif",
       "openRun": false,
@@ -32144,7 +30953,7 @@
       "startDate": "2026-12-15",
       "endDate": "2026-12-15",
       "genre": "서양음악(클래식)",
-      "venue": "아트센터 인천 (콘서트홀)",
+      "venue": "아트센터 인천",
       "sido": "인천",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308291_261207_114056.gif",
       "openRun": false,
@@ -32342,7 +31151,7 @@
       "startDate": "2026-12-15",
       "endDate": "2026-12-19",
       "genre": "연극",
-      "venue": "공간소극장 [대연역] (공간소극장 [대연역] )",
+      "venue": "공간소극장 [대연역]",
       "sido": "부산",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308435_261208_102430.jpg",
       "openRun": false,
@@ -32500,7 +31309,7 @@
       "startDate": "2026-12-15",
       "endDate": "2026-12-15",
       "genre": "대중음악",
-      "venue": "옥타바리움 라이브홀 (공연장(B1))",
+      "venue": "옥타바리움 라이브홀",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308274_261207_104417.png",
       "openRun": false,
@@ -32914,7 +31723,7 @@
       "startDate": "2026-12-16",
       "endDate": "2026-12-16",
       "genre": "무용(서양/한국무용)",
-      "venue": "두리춤터 (FOYER)",
+      "venue": "두리춤터",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308412_261207_163301.png",
       "openRun": false,
@@ -33165,7 +31974,7 @@
       "startDate": "2026-12-16",
       "endDate": "2026-12-16",
       "genre": "서양음악(클래식)",
-      "venue": "아트센터 인천 (다목적홀)",
+      "venue": "아트센터 인천",
       "sido": "인천",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308398_261207_155937.jpg",
       "openRun": false,
@@ -33660,7 +32469,7 @@
       "startDate": "2026-12-16",
       "endDate": "2026-12-16",
       "genre": "한국음악(국악)",
-      "venue": "서울돈화문국악당 (서울돈화문국악당)",
+      "venue": "서울돈화문국악당",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308303_261207_123710.png",
       "openRun": false,
@@ -33684,6 +32493,41 @@
         }
       ],
       "updatedAt": "2026-12-07 15:00:03.077844"
+    },
+    {
+      "id": "PF307556",
+      "title": "제11회 예술인형축제",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-20",
+      "genre": "연극",
+      "venue": "아르코 꿈밭극장 (아르코꿈밭극장)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307556_261126_144735.jpg",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2026-12"
+      ],
+      "cast": "문재현 , 유홍영 등",
+      "crew": "문재현, 유홍영, 이정민 등",
+      "runtime": "50시간",
+      "ageLimit": "만 9세 이상",
+      "price": "전석 20,000원",
+      "timeGuide": "수요일(18:00), 목요일 ~ 금요일(19:00), 토요일(15:00), 일요일(14:00)",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307556_202611260247358640.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1783684"
+        },
+        {
+          "name": "아르코대학로예술극장(한국문화예술위원회)",
+          "url": "https://theater.arko.or.kr/product/performance/259594"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF280845",
@@ -33765,7 +32609,7 @@
       "startDate": "2026-12-16",
       "endDate": "2026-12-16",
       "genre": "서양음악(클래식)",
-      "venue": "반포심산아트홀 (반포심산아트홀)",
+      "venue": "반포심산아트홀",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308334_261207_135109.gif",
       "openRun": false,
@@ -34617,7 +33461,7 @@
       "startDate": "2026-12-17",
       "endDate": "2026-12-17",
       "genre": "복합",
-      "venue": "계룡문화예술의전당 (대공연장)",
+      "venue": "계룡문화예술의전당",
       "sido": "충남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308280_261207_110845.gif",
       "openRun": false,
@@ -34910,7 +33754,7 @@
       "startDate": "2026-12-17",
       "endDate": "2026-12-17",
       "genre": "연극",
-      "venue": "청양문예회관 (소공연장)",
+      "venue": "청양문예회관",
       "sido": "충남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308451_261208_111002.png",
       "openRun": false,
@@ -35104,7 +33948,7 @@
       "startDate": "2026-12-17",
       "endDate": "2026-12-17",
       "genre": "무용(서양/한국무용)",
-      "venue": "두리춤터 (Black Box)",
+      "venue": "두리춤터",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308268_261204_165607.png",
       "openRun": false,
@@ -35292,7 +34136,7 @@
       "startDate": "2026-12-17",
       "endDate": "2026-12-17",
       "genre": "뮤지컬",
-      "venue": "XSCALA(엑스칼라) (공연장)",
+      "venue": "XSCALA(엑스칼라)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308301_261207_122151.png",
       "openRun": false,
@@ -35737,7 +34581,7 @@
       "startDate": "2026-12-17",
       "endDate": "2026-12-17",
       "genre": "대중음악",
-      "venue": "센텀아트홀 (센텀아트홀)",
+      "venue": "센텀아트홀",
       "sido": "부산",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308282_261207_111655.jpg",
       "openRun": false,
@@ -35801,7 +34645,7 @@
       "startDate": "2026-12-17",
       "endDate": "2026-12-18",
       "genre": "서양음악(클래식)",
-      "venue": "복합문화공간 플랜에이 (플랜에이 B홀)",
+      "venue": "복합문화공간 플랜에이",
       "sido": "대전",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308323_261207_133030.gif",
       "openRun": false,
@@ -36200,7 +35044,7 @@
       "startDate": "2026-12-17",
       "endDate": "2026-12-17",
       "genre": "한국음악(국악)",
-      "venue": "국립국악원 (풍류사랑방)",
+      "venue": "국립국악원",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308350_261207_142000.png",
       "openRun": false,
@@ -36585,7 +35429,7 @@
       "startDate": "2026-12-17",
       "endDate": "2026-12-17",
       "genre": "복합",
-      "venue": "3.15아트센터 (대극장)",
+      "venue": "3.15아트센터",
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308345_261207_141050.jpg",
       "openRun": false,
@@ -36656,7 +35500,7 @@
       "startDate": "2026-12-17",
       "endDate": "2026-12-17",
       "genre": "서양음악(클래식)",
-      "venue": "청정아트홀 (청정아트홀)",
+      "venue": "청정아트홀",
       "sido": "강원",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308468_261208_115039.jpg",
       "openRun": false,
@@ -36969,7 +35813,7 @@
       "startDate": "2026-12-17",
       "endDate": "2026-12-17",
       "genre": "무용(서양/한국무용)",
-      "venue": "M극장 (M극장)",
+      "venue": "M극장",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308374_261207_151156.jpg",
       "openRun": false,
@@ -37067,7 +35911,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-19",
       "genre": "복합",
-      "venue": "아트스페이스 흥학관 (아트스페이스 흥학관)",
+      "venue": "아트스페이스 흥학관",
       "sido": "전남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308377_261207_152012.gif",
       "openRun": false,
@@ -37296,7 +36140,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "서양음악(클래식)",
-      "venue": "안산문화예술의전당 (달맞이극장)",
+      "venue": "안산문화예술의전당",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308275_261207_104417.jpg",
       "openRun": false,
@@ -37879,7 +36723,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "뮤지컬",
-      "venue": "서초문화예술회관(구. 서초구민회관) (아트홀(대강당))",
+      "venue": "서초문화예술회관(구. 서초구민회관)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308325_261207_133053.jpg",
       "openRun": false,
@@ -38012,7 +36856,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "대중음악",
-      "venue": "송도문화마루 (마루스테이지 )",
+      "venue": "송도문화마루",
       "sido": "인천",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308402_261207_161031.jpg",
       "openRun": false,
@@ -38176,7 +37020,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "대중음악",
-      "venue": "프리즘홀 (프리즘플러스) (프리즘홀 (프리즘플러스) )",
+      "venue": "프리즘홀 (프리즘플러스)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308448_261208_110138.jpg",
       "openRun": false,
@@ -38211,7 +37055,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "서양음악(클래식)",
-      "venue": "양산문화예술회관 (대공연장)",
+      "venue": "양산문화예술회관",
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308337_261207_135722.png",
       "openRun": false,
@@ -38808,7 +37652,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "서양음악(클래식)",
-      "venue": "수성아트피아 (대극장 (대공연장) )",
+      "venue": "수성아트피아",
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308478_261208_131105.jpg",
       "openRun": false,
@@ -38998,7 +37842,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "복합",
-      "venue": "대구콘서트하우스 (챔버홀 (소공연장) )",
+      "venue": "대구콘서트하우스",
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308386_261207_153354.png",
       "openRun": false,
@@ -39188,7 +38032,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "서양음악(클래식)",
-      "venue": "덕호아트홀 (덕호아트홀)",
+      "venue": "덕호아트홀",
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308272_261207_103832.jpg",
       "openRun": false,
@@ -39295,7 +38139,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "한국음악(국악)",
-      "venue": "강릉단오제전수교육관 (구. 단오문화관) (공연장)",
+      "venue": "강릉단오제전수교육관 (구. 단오문화관)",
       "sido": "강원",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308370_261207_150328.png",
       "openRun": false,
@@ -39456,7 +38300,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "서양음악(클래식)",
-      "venue": "부암아트홀 (부암아트홀)",
+      "venue": "부암아트홀",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308285_261207_111741.gif",
       "openRun": false,
@@ -39590,7 +38434,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-20",
       "genre": "연극",
-      "venue": "프로젝트그룹 낙타 스튜디오 (프로젝트그룹 낙타 스튜디오(B1))",
+      "venue": "프로젝트그룹 낙타 스튜디오",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308506_261208_141828.jpg",
       "openRun": false,
@@ -39788,7 +38632,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "서양음악(클래식)",
-      "venue": "대구콘서트하우스 (그랜드홀 (대공연장) )",
+      "venue": "대구콘서트하우스",
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308417_261207_165022.jpg",
       "openRun": false,
@@ -39850,7 +38694,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "대중음악",
-      "venue": "세티 라이브홀 (SETI LIVE HALL) (세티 라이브홀 (SETI LIVE HALL) )",
+      "venue": "세티 라이브홀 (SETI LIVE HALL)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308399_261207_160306.jpg",
       "openRun": false,
@@ -39939,7 +38783,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "한국음악(국악)",
-      "venue": "수성아트피아 (소극장 (소공연장) )",
+      "venue": "수성아트피아",
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308359_261207_144046.gif",
       "openRun": false,
@@ -40163,7 +39007,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
       "genre": "서양음악(클래식)",
-      "venue": "일신홀 (일신홀)",
+      "venue": "일신홀",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308501_261208_140809.gif",
       "openRun": false,
@@ -40483,7 +39327,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "genre": "한국음악(국악)",
-      "venue": "경기아트센터(구. 경기도문화의전당) (대극장)",
+      "venue": "경기아트센터(구. 경기도문화의전당)",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305919_261126_134038.jpg",
       "openRun": false,
@@ -40924,7 +39768,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "genre": "서양음악(클래식)",
-      "venue": "푸르지오아트홀 (푸르지오아트홀)",
+      "venue": "푸르지오아트홀",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308493_261208_134614.gif",
       "openRun": false,
@@ -41178,7 +40022,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "genre": "뮤지컬",
-      "venue": "김해 장유문화센터 (공연장)",
+      "venue": "김해 장유문화센터",
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308363_261207_144501.png",
       "openRun": false,
@@ -42853,7 +41697,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-27",
       "genre": "연극",
-      "venue": "우리소극장 [의정부] (우리소극장 [의정부])",
+      "venue": "우리소극장 [의정부]",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308321_261207_132541.jpg",
       "openRun": false,
@@ -42946,7 +41790,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "genre": "뮤지컬",
-      "venue": "서초문화예술회관(구. 서초구민회관) (아트홀(대강당))",
+      "venue": "서초문화예술회관(구. 서초구민회관)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308371_261207_150331.jpg",
       "openRun": false,
@@ -43369,7 +42213,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "genre": "서양음악(클래식)",
-      "venue": "쌀롱드무지끄 (쌀롱드무지끄)",
+      "venue": "쌀롱드무지끄",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308307_261207_125211.jpg",
       "openRun": false,
@@ -43399,7 +42243,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "genre": "뮤지컬",
-      "venue": "예산문예회관 (예산문예회관)",
+      "venue": "예산문예회관",
       "sido": "충남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308479_261208_131448.jpg",
       "openRun": false,
@@ -44451,7 +43295,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "genre": "무용(서양/한국무용)",
-      "venue": "영월군문화예술회관 (영월군문화예술회관)",
+      "venue": "영월군문화예술회관",
       "sido": "강원",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308486_261208_133221.gif",
       "openRun": false,
@@ -44580,7 +43424,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "genre": "서양음악(클래식)",
-      "venue": "순천문화예술회관 (대극장)",
+      "venue": "순천문화예술회관",
       "sido": "전남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308404_261207_161740.jpg",
       "openRun": false,
@@ -44712,7 +43556,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-20",
       "genre": "연극",
-      "venue": "세종문화회관 (세종S씨어터)",
+      "venue": "세종문화회관",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308419_261207_170706.jpg",
       "openRun": false,
@@ -44911,7 +43755,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "genre": "서양음악(클래식)",
-      "venue": "꿈의숲아트센터 (콘서트홀)",
+      "venue": "꿈의숲아트센터",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308294_261207_115410.png",
       "openRun": false,
@@ -45006,7 +43850,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "genre": "서양음악(클래식)",
-      "venue": "광림아트센터 (장천홀)",
+      "venue": "광림아트센터",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308343_261207_140406.jpg",
       "openRun": false,
@@ -45504,7 +44348,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "genre": "서커스/마술",
-      "venue": "청송문화예술회관 (대공연장)",
+      "venue": "청송문화예술회관",
       "sido": "경북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308480_261208_131553.png",
       "openRun": false,
@@ -46124,7 +44968,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "genre": "무용(서양/한국무용)",
-      "venue": "인제하늘내린센터 (대공연장)",
+      "venue": "인제하늘내린센터",
       "sido": "강원",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308508_261208_142306.gif",
       "openRun": false,
@@ -47564,7 +46408,7 @@
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
       "genre": "대중음악",
-      "venue": "CJ아지트 광흥창 (CJ아지트 광흥창)",
+      "venue": "CJ아지트 광흥창",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308319_261207_132111.gif",
       "openRun": false,
@@ -48177,6 +47021,43 @@
       "updatedAt": "2026-11-05 15:00:03.098692"
     },
     {
+      "id": "PF305257",
+      "title": "부모님을 위한 효 콘서트: 당신의 청춘 K-트롯 레전드 쇼 [청주]",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "genre": "대중음악",
+      "venue": "청주 오스코 (전시홀1관)",
+      "sido": "충북",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305257_261208_164357.jpg",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2026-12"
+      ],
+      "cast": "진성철, 김미란, 김성철, 박준우, 김태연",
+      "runtime": "2시간 30분",
+      "ageLimit": "전체 관람가",
+      "price": "R석 80,000원, S석 60,000원, A석 40,000원",
+      "timeGuide": "일요일(16:00)",
+      "producer": "(주)이씨온플러스",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305257_202612080444363480.jpg",
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305257_202612080444363551.jpg",
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305257_202612080444363592.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "NHN티켓링크",
+          "url": "http://www.ticketlink.co.kr/product/66708"
+        },
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1769234"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF300834",
       "title": "빨간코 루돌프와 산타클로스 [세종]",
       "startDate": "2026-12-20",
@@ -48606,7 +47487,7 @@
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
       "genre": "서양음악(클래식)",
-      "venue": "쌀롱드무지끄 (쌀롱드무지끄)",
+      "venue": "쌀롱드무지끄",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308487_261208_133358.jpg",
       "openRun": false,
@@ -48636,7 +47517,7 @@
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
       "genre": "서양음악(클래식)",
-      "venue": "쌀롱드무지끄 (쌀롱드무지끄)",
+      "venue": "쌀롱드무지끄",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308403_261207_161311.jpg",
       "openRun": false,
@@ -48795,7 +47676,7 @@
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
       "genre": "서양음악(클래식)",
-      "venue": "피오레아트앤엔터(피오레움) (공연장)",
+      "venue": "피오레아트앤엔터(피오레움)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308281_261207_111008.png",
       "openRun": false,
@@ -48858,7 +47739,7 @@
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
       "genre": "한국음악(국악)",
-      "venue": "국립국악원 (풍류사랑방)",
+      "venue": "국립국악원",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308367_261207_145420.jpg",
       "openRun": false,
@@ -48917,7 +47798,7 @@
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
       "genre": "서양음악(클래식)",
-      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "venue": "금호아트홀 연세",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308420_261207_171559.gif",
       "openRun": false,
@@ -49838,7 +48719,7 @@
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
       "genre": "서양음악(클래식)",
-      "venue": "아르케아트홀 (공연장(4층) )",
+      "venue": "아르케아트홀",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308057_261203_095817.jpg",
       "openRun": false,
@@ -49870,7 +48751,7 @@
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
       "genre": "대중음악",
-      "venue": "사운드스테이션MA (사운드스테이션MA)",
+      "venue": "사운드스테이션MA",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308408_261207_162537.png",
       "openRun": false,
@@ -50263,7 +49144,7 @@
       "startDate": "2026-12-21",
       "endDate": "2026-12-21",
       "genre": "서양음악(클래식)",
-      "venue": "숲세권 라이브 카인드스퀘어점  (숲세권 라이브 카인드스퀘어점 )",
+      "venue": "숲세권 라이브 카인드스퀘어점",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308332_261207_134342.jpg",
       "openRun": false,
@@ -50591,7 +49472,7 @@
       "startDate": "2026-12-21",
       "endDate": "2026-12-21",
       "genre": "서양음악(클래식)",
-      "venue": "김정문화회관 (김정문화회관)",
+      "venue": "김정문화회관",
       "sido": "제주",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308441_261208_103455.jpg",
       "openRun": false,
@@ -50685,7 +49566,7 @@
       "startDate": "2026-12-21",
       "endDate": "2026-12-21",
       "genre": "무용(서양/한국무용)",
-      "venue": "충남도청 문예회관 (충남도청 문예회관)",
+      "venue": "충남도청 문예회관",
       "sido": "충남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308357_261207_143555.gif",
       "openRun": false,
@@ -51097,7 +49978,7 @@
       "startDate": "2026-12-22",
       "endDate": "2026-12-27",
       "genre": "연극",
-      "venue": "나인진홀 (구.청년극장) (나인진홀 3관(5F))",
+      "venue": "나인진홀 (구.청년극장)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308416_261207_164753.gif",
       "openRun": false,
@@ -51162,7 +50043,7 @@
       "startDate": "2026-12-22",
       "endDate": "2026-12-22",
       "genre": "뮤지컬",
-      "venue": "완도문화예술의전당 (완도문화예술의전당)",
+      "venue": "완도문화예술의전당",
       "sido": "전남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308390_261207_154406.jpg",
       "openRun": false,
@@ -51324,7 +50205,7 @@
       "startDate": "2026-12-22",
       "endDate": "2026-12-22",
       "genre": "서양음악(클래식)",
-      "venue": "선릉문화공간 제이드409 (선릉문화공간 제이드409)",
+      "venue": "선릉문화공간 제이드409",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308068_261203_102831.png",
       "openRun": false,
@@ -52056,7 +50937,7 @@
       "startDate": "2026-12-22",
       "endDate": "2026-12-22",
       "genre": "무용(서양/한국무용)",
-      "venue": "충남도청 문예회관 (충남도청 문예회관)",
+      "venue": "충남도청 문예회관",
       "sido": "충남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308360_261207_144140.gif",
       "openRun": false,
@@ -52340,6 +51221,36 @@
       "updatedAt": "2026-11-06 15:00:03.112494"
     },
     {
+      "id": "PF307993",
+      "title": "김상아 가야금 독주회: Scène",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "genre": "한국음악(국악)",
+      "venue": "서울돈화문국악당 (서울돈화문국악당)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307993_261202_130815.jpg",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2026-12"
+      ],
+      "cast": "김상아",
+      "runtime": "1시간",
+      "ageLimit": "8세 이상",
+      "price": "전석무료",
+      "timeGuide": "수요일(19:30)",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307993_202612020109100750.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "서울돈화문국악당",
+          "url": "http://sdtt.moonhwain.kr/rsvc/rsv_pm.html?b_id=sdtt&p_idx=731"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF307761",
       "title": "김성연의 월간마임 14주년 기념공연: 김성연의 마임: 세계 (世界)",
       "startDate": "2026-12-23",
@@ -52459,7 +51370,7 @@
       "startDate": "2026-12-23",
       "endDate": "2026-12-23",
       "genre": "서양음악(클래식)",
-      "venue": "달서아트센터 (구. 웃는얼굴아트센터) (청룡홀)",
+      "venue": "달서아트센터 (구. 웃는얼굴아트센터)",
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308310_261207_125846.jpg",
       "openRun": false,
@@ -53452,7 +52363,7 @@
       "startDate": "2026-12-23",
       "endDate": "2026-12-23",
       "genre": "뮤지컬",
-      "venue": "충주시문화회관 (충주시문화회관)",
+      "venue": "충주시문화회관",
       "sido": "충북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308463_261208_113159.png",
       "openRun": false,
@@ -53524,7 +52435,7 @@
       "startDate": "2026-12-23",
       "endDate": "2026-12-23",
       "genre": "서양음악(클래식)",
-      "venue": "온쉼표 (온쉼표)",
+      "venue": "온쉼표",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308361_261207_144141.png",
       "openRun": false,
@@ -53682,7 +52593,7 @@
       "startDate": "2026-12-23",
       "endDate": "2026-12-23",
       "genre": "한국음악(국악)",
-      "venue": "장성문화예술회관 (대공연장)",
+      "venue": "장성문화예술회관",
       "sido": "전남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308338_261207_135722.jpg",
       "openRun": false,
@@ -54233,9 +53144,9 @@
       "startDate": "2026-12-24",
       "endDate": "2026-12-26",
       "genre": "뮤지컬",
-      "venue": "별별마당 우금치 (관용극장)",
+      "venue": "별별마당 우금치",
       "sido": "대전",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308483_261208_132345.jpg",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308483_261209_104113.jpg",
       "openRun": false,
       "state": "공연예정",
       "months": [
@@ -54266,7 +53177,7 @@
       "startDate": "2026-12-24",
       "endDate": "2026-12-27",
       "genre": "연극",
-      "venue": "대학로 스카이씨어터 (2관(5층 구 JK아트홀))",
+      "venue": "대학로 스카이씨어터",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308388_261207_153921.gif",
       "openRun": false,
@@ -54659,7 +53570,7 @@
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
       "genre": "대중음악",
-      "venue": "KT&G 상상마당 라이브홀 [마포] (KT&G 상상마당 라이브홀 [마포] )",
+      "venue": "KT&G 상상마당 라이브홀 [마포]",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308375_261207_151312.png",
       "openRun": false,
@@ -55718,12 +54629,59 @@
       "updatedAt": "2026-12-04 15:00:03.078059"
     },
     {
+      "id": "PF307197",
+      "title": "어바웃타임 [광주]",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-25",
+      "genre": "연극",
+      "venue": "국립아시아문화전당 (극장3)",
+      "sido": "전남",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307197_261123_134656.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2026-12"
+      ],
+      "cast": "김윤식, 이슬기, 홍채현, 박범석",
+      "runtime": "1시간 30분",
+      "ageLimit": "만 13세 이상",
+      "price": "전석 40,000원",
+      "timeGuide": "목요일 ~ 금요일(13:00,16:30,20:00)",
+      "producer": "(주)플레이더부산, (주)플레이더부산, 피비컴퍼니",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307197_202612080447479860.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "NHN티켓링크",
+          "url": "http://www.ticketlink.co.kr/product/67202"
+        },
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1783906"
+        },
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016764"
+        },
+        {
+          "name": "멜론티켓",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=214407"
+        },
+        {
+          "name": "타임티켓",
+          "url": "https://timeticket.co.kr/product/7594"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF307191",
       "title": "어바웃타임 [울산]",
       "startDate": "2026-12-24",
       "endDate": "2026-12-25",
       "genre": "연극",
-      "venue": "J아트홀 (J아트홀)",
+      "venue": "J아트홀",
       "sido": "울산",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307191_261123_133728.gif",
       "openRun": false,
@@ -56790,7 +55748,7 @@
       "startDate": "2026-12-24",
       "endDate": "2026-12-26",
       "genre": "서커스/마술",
-      "venue": "에이페이지 (에이페이지)",
+      "venue": "에이페이지",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308312_261207_130223.png",
       "openRun": false,
@@ -56819,7 +55777,7 @@
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
       "genre": "서양음악(클래식)",
-      "venue": "경북도청 동락관 (경북도청 동락관)",
+      "venue": "경북도청 동락관",
       "sido": "경북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308469_261208_120358.png",
       "openRun": false,
@@ -57012,7 +55970,7 @@
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
       "genre": "서양음악(클래식)",
-      "venue": "프라움악기박물관  (콘서트홀(2F) )",
+      "venue": "프라움악기박물관",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308143_261203_143752.gif",
       "openRun": false,
@@ -57624,7 +56582,7 @@
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
       "genre": "대중음악",
-      "venue": "얼라이브홀(구. 크랙홀) (얼라이브홀(구. 크랙홀))",
+      "venue": "얼라이브홀(구. 크랙홀)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308517_261208_145854.jpg",
       "openRun": false,
@@ -57781,7 +56739,7 @@
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
       "genre": "서양음악(클래식)",
-      "venue": "대전평송청소년문화센터 (평송홀(대극장))",
+      "venue": "대전평송청소년문화센터",
       "sido": "대전",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308313_261207_130446.png",
       "openRun": false,
@@ -57805,12 +56763,41 @@
       "updatedAt": "2026-12-07 15:00:03.077844"
     },
     {
+      "id": "PF308423",
+      "title": "The Kandle [서울]",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-25",
+      "genre": "서양음악(클래식)",
+      "venue": "클래시카 서울 (클래시카 서울)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308423_261207_172911.png",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2026-12"
+      ],
+      "runtime": "1시간",
+      "ageLimit": "5세 이상",
+      "price": "VIP석 40,000원",
+      "timeGuide": "목요일 ~ 금요일(19:00)",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308423_202612070529115320.png"
+      ],
+      "tickets": [
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/796595"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF308407",
       "title": "The Kandle [수원]",
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
       "genre": "서양음악(클래식)",
-      "venue": "AK플라자 [수원] (아트홀 )",
+      "venue": "AK플라자 [수원]",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308407_261207_162536.png",
       "openRun": false,
@@ -57839,7 +56826,7 @@
       "startDate": "2026-12-24",
       "endDate": "2026-12-25",
       "genre": "서양음악(클래식)",
-      "venue": "챗 베이커 [안성] (챗 베이커)",
+      "venue": "챗 베이커 [안성]",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308414_261207_163849.png",
       "openRun": false,
@@ -57868,7 +56855,7 @@
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
       "genre": "서양음악(클래식)",
-      "venue": "예문아트홀 (소공연장)",
+      "venue": "예문아트홀",
       "sido": "울산",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308510_261208_143054.png",
       "openRun": false,
@@ -57897,7 +56884,7 @@
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
       "genre": "서양음악(클래식)",
-      "venue": "동우아트홀 (동우아트홀)",
+      "venue": "동우아트홀",
       "sido": "전북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308400_261207_160726.png",
       "openRun": false,
@@ -57919,6 +56906,35 @@
         }
       ],
       "updatedAt": "2026-12-07 18:00:03.049566"
+    },
+    {
+      "id": "PF308518",
+      "title": "The Kandle [충청]",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "genre": "서양음악(클래식)",
+      "venue": "예술나눔 터 (예술나눔 터)",
+      "sido": "충북",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308518_261208_150113.png",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2026-12"
+      ],
+      "runtime": "1시간",
+      "ageLimit": "만 5세 이상",
+      "price": "VIP석 40,000원",
+      "timeGuide": "목요일(17:00)",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308518_202612080301136440.png"
+      ],
+      "tickets": [
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1015842"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF306899",
@@ -58128,7 +57144,7 @@
       "startDate": "2026-12-25",
       "endDate": "2026-12-27",
       "genre": "연극",
-      "venue": "애기똥풀 인형극장 (애기똥풀 인형극장(3F))",
+      "venue": "애기똥풀 인형극장",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308443_261208_104750.gif",
       "openRun": false,
@@ -58854,7 +57870,7 @@
       "startDate": "2026-12-25",
       "endDate": "2026-12-25",
       "genre": "대중음악",
-      "venue": "복합문화공간 몽향 (복합문화공간 몽향)",
+      "venue": "복합문화공간 몽향",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308395_261207_155614.jpg",
       "openRun": false,
@@ -59698,7 +58714,7 @@
       "startDate": "2026-12-25",
       "endDate": "2026-12-25",
       "genre": "서양음악(클래식)",
-      "venue": "SC BRIGHT HALL (SC BRIGHT HALL)",
+      "venue": "SC BRIGHT HALL",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308516_261208_144810.jpg",
       "openRun": false,
@@ -61377,6 +60393,37 @@
       "updatedAt": "2026-08-19 11:20:39"
     },
     {
+      "id": "PF307365",
+      "title": "크리스마스 캐럴 [목포]",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-26",
+      "genre": "뮤지컬",
+      "venue": "목포시민문화체육센터 (대공연장)",
+      "sido": "전남",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307365_261124_150424.jpg",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2026-12"
+      ],
+      "crew": "김재영, 정경진",
+      "runtime": "1시간 10분",
+      "ageLimit": "5세 이상",
+      "price": "전석무료",
+      "timeGuide": "토요일(16:00), HOL(16:00)",
+      "producer": "목포시립극단, 목포시립극단, 목포시청",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307365_202611240301503440.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "NHN티켓링크",
+          "url": "http://www.ticketlink.co.kr/product/67099"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF306122",
       "title": "크리스마스 콘서트",
       "startDate": "2026-12-25",
@@ -61551,7 +60598,7 @@
       "startDate": "2026-12-25",
       "endDate": "2026-12-25",
       "genre": "연극",
-      "venue": "청라복합문화센터 블루노바홀 (공연장)",
+      "venue": "청라복합문화센터 블루노바홀",
       "sido": "인천",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307243_261123_153418.gif",
       "openRun": false,
@@ -62470,7 +61517,7 @@
       "startDate": "2026-12-25",
       "endDate": "2026-12-25",
       "genre": "서양음악(클래식)",
-      "venue": "로컬문화기지 안락 (로컬문화기지 안락)",
+      "venue": "로컬문화기지 안락",
       "sido": "경북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308422_261207_172333.png",
       "openRun": false,
@@ -62499,7 +61546,7 @@
       "startDate": "2026-12-25",
       "endDate": "2026-12-25",
       "genre": "서양음악(클래식)",
-      "venue": "공간다락 (소공연장)",
+      "venue": "공간다락",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308410_261207_162926.png",
       "openRun": false,
@@ -62799,6 +61846,38 @@
       "updatedAt": "2026-12-01 15:00:03.039801"
     },
     {
+      "id": "PF308080",
+      "title": "김덕우의 크리스마스 기부 콘서트: 함께Ⅲ",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "genre": "서양음악(클래식)",
+      "venue": "영산아트홀 (영산아트홀)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308080_261203_104700.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2026-12"
+      ],
+      "cast": "김덕우, 장서원, 이지현, 윤수현, 엄주은, 강이랑, 이해찬",
+      "crew": "김덕우",
+      "runtime": "1시간 40분",
+      "ageLimit": "8세 이상",
+      "price": "R석 50,000원, S석 30,000원",
+      "timeGuide": "토요일(19:30)",
+      "producer": "(주)프레스토컴퍼니",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308080_202612031047006630.gif"
+      ],
+      "tickets": [
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017141"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF306649",
       "title": "김민성 연말 단독 콘서트: SHELTER",
       "startDate": "2026-12-26",
@@ -63057,7 +62136,7 @@
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "genre": "대중음악",
-      "venue": "레드포인트 (공연장)",
+      "venue": "레드포인트",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308348_261207_141451.gif",
       "openRun": false,
@@ -63254,7 +62333,7 @@
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "genre": "대중음악",
-      "venue": "문래재즈IN (문래재즈IN)",
+      "venue": "문래재즈IN",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308308_261207_125557.gif",
       "openRun": false,
@@ -63763,7 +62842,7 @@
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "genre": "대중음악",
-      "venue": "우무지 (우무지)",
+      "venue": "우무지",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308461_261208_113152.png",
       "openRun": false,
@@ -64152,7 +63231,7 @@
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "genre": "대중음악",
-      "venue": "카페 어게인 74 (카페 어게인 74)",
+      "venue": "카페 어게인 74",
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308490_261208_134336.jpg",
       "openRun": false,
@@ -64336,7 +63415,7 @@
       "startDate": "2026-12-26",
       "endDate": "2026-12-27",
       "genre": "뮤지컬",
-      "venue": "검단복지회관 (공연장(대강당))",
+      "venue": "검단복지회관",
       "sido": "인천",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308491_261208_134546.gif",
       "openRun": false,
@@ -64397,7 +63476,7 @@
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "genre": "대중음악",
-      "venue": "성주문화예술회관 (대공연장)",
+      "venue": "성주문화예술회관",
       "sido": "경북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308446_261208_105854.jpg",
       "openRun": false,
@@ -65359,7 +64438,7 @@
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "genre": "뮤지컬",
-      "venue": "강진아트홀 (대공연장)",
+      "venue": "강진아트홀",
       "sido": "전남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308376_261207_151644.jpg",
       "openRun": false,
@@ -65419,7 +64498,7 @@
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "genre": "대중음악",
-      "venue": "무신사 개러지 (구. 왓챠홀) (무신사 개러지 (구. 왓챠홀) )",
+      "venue": "무신사 개러지 (구. 왓챠홀)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308495_261208_135333.png",
       "openRun": false,
@@ -66170,7 +65249,7 @@
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "genre": "대중음악",
-      "venue": "세티 라이브홀 (SETI LIVE HALL) (세티 라이브홀 (SETI LIVE HALL) )",
+      "venue": "세티 라이브홀 (SETI LIVE HALL)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308372_261207_150559.jpg",
       "openRun": false,
@@ -66201,7 +65280,7 @@
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "genre": "서양음악(클래식)",
-      "venue": "서산시문화회관 (소공연장)",
+      "venue": "서산시문화회관",
       "sido": "충남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308515_261208_144309.png",
       "openRun": false,
@@ -66230,7 +65309,7 @@
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "genre": "서양음악(클래식)",
-      "venue": "아산시 평생학습관(아산아트홀) (아산아트홀(아산시평생학습관))",
+      "venue": "아산시 평생학습관(아산아트홀)",
       "sido": "충남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308411_261207_163301.png",
       "openRun": false,
@@ -66259,7 +65338,7 @@
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "genre": "서양음악(클래식)",
-      "venue": "천안시청소년복합커뮤니티센터 (대공연장 )",
+      "venue": "천안시청소년복합커뮤니티센터",
       "sido": "충남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308427_261207_175051.png",
       "openRun": false,
@@ -66288,7 +65367,7 @@
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "genre": "대중음악",
-      "venue": "톤스튜디오 서울 (A ROOM)",
+      "venue": "톤스튜디오 서울",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308454_261208_111801.jpg",
       "openRun": false,
@@ -66814,7 +65893,7 @@
       "startDate": "2026-12-27",
       "endDate": "2026-12-27",
       "genre": "서양음악(클래식)",
-      "venue": "대구범어대성당 (드망즈홀)",
+      "venue": "대구범어대성당",
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308466_261208_114312.jpg",
       "openRun": false,
@@ -67035,7 +66114,7 @@
       "startDate": "2026-12-27",
       "endDate": "2026-12-27",
       "genre": "서양음악(클래식)",
-      "venue": "대구콘서트하우스 (챔버홀 (소공연장) )",
+      "venue": "대구콘서트하우스",
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308513_261208_143655.jpg",
       "openRun": false,
@@ -67420,7 +66499,7 @@
       "startDate": "2026-12-27",
       "endDate": "2026-12-27",
       "genre": "대중음악",
-      "venue": "숲세권 라이브 카인드스퀘어점  (숲세권 라이브 카인드스퀘어점 )",
+      "venue": "숲세권 라이브 카인드스퀘어점",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308477_261208_131018.jpg",
       "openRun": false,
@@ -67846,7 +66925,7 @@
       "startDate": "2026-12-27",
       "endDate": "2026-12-27",
       "genre": "서양음악(클래식)",
-      "venue": "천마아트센터 (그랜드홀)",
+      "venue": "천마아트센터",
       "sido": "경북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308299_261207_121154.png",
       "openRun": false,
@@ -68358,7 +67437,7 @@
       "startDate": "2026-12-27",
       "endDate": "2026-12-27",
       "genre": "대중음악",
-      "venue": "GB가빈아트홀 (GB가빈아트홀)",
+      "venue": "GB가빈아트홀",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308336_261207_135152.jpg",
       "openRun": false,
@@ -68388,7 +67467,7 @@
       "startDate": "2026-12-27",
       "endDate": "2026-12-27",
       "genre": "서양음악(클래식)",
-      "venue": "꿈의숲아트센터 (콘서트홀)",
+      "venue": "꿈의숲아트센터",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308373_261207_150805.png",
       "openRun": false,
@@ -68672,7 +67751,7 @@
       "startDate": "2026-12-27",
       "endDate": "2026-12-27",
       "genre": "대중음악",
-      "venue": "CJ아지트 광흥창 (CJ아지트 광흥창)",
+      "venue": "CJ아지트 광흥창",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308458_261208_112325.jpg",
       "openRun": false,
@@ -68795,7 +67874,7 @@
       "startDate": "2026-12-28",
       "endDate": "2026-12-30",
       "genre": "연극",
-      "venue": "퀴어페미연극센터  (페미씨어터)",
+      "venue": "퀴어페미연극센터",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308392_261207_154557.png",
       "openRun": false,
@@ -69012,7 +68091,7 @@
       "startDate": "2026-12-29",
       "endDate": "2027-02-14",
       "genre": "뮤지컬",
-      "venue": "동아백화점 아트홀 (동아백화점 아트홀)",
+      "venue": "동아백화점 아트홀",
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308389_261207_153921.jpg",
       "openRun": false,
@@ -69110,7 +68189,7 @@
       "startDate": "2026-12-29",
       "endDate": "2026-12-29",
       "genre": "대중음악",
-      "venue": "영천시민회관 (스타홀)",
+      "venue": "영천시민회관",
       "sido": "경북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308456_261208_111954.jpg",
       "openRun": false,
@@ -69405,7 +68484,7 @@
       "startDate": "2026-12-29",
       "endDate": "2026-12-30",
       "genre": "연극",
-      "venue": "청석에듀씨어터 (청석에듀씨어터)",
+      "venue": "청석에듀씨어터",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308341_261207_140238.jpg",
       "openRun": false,
@@ -69532,7 +68611,7 @@
       "startDate": "2026-12-29",
       "endDate": "2026-12-29",
       "genre": "서양음악(클래식)",
-      "venue": "예술의전당 [서울] (리사이틀홀)",
+      "venue": "예술의전당 [서울]",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308340_261207_140237.gif",
       "openRun": false,
@@ -69914,7 +68993,7 @@
       "startDate": "2026-12-30",
       "endDate": "2026-12-30",
       "genre": "서양음악(클래식)",
-      "venue": "음악의집 (음악의집)",
+      "venue": "음악의집",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308425_261207_174119.jpg",
       "openRun": false,
@@ -69947,7 +69026,7 @@
       "startDate": "2026-12-30",
       "endDate": "2026-12-30",
       "genre": "서양음악(클래식)",
-      "venue": "성남아트센터 (앙상블씨어터)",
+      "venue": "성남아트센터",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308305_261207_124134.gif",
       "openRun": false,
@@ -70165,6 +69244,37 @@
         }
       ],
       "updatedAt": "2026-11-17 15:00:03.079705"
+    },
+    {
+      "id": "PF307734",
+      "title": "넥스트 스테이지: 갈라 콘서트",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "genre": "서양음악(클래식)",
+      "venue": "스타인웨이 갤러리 서울 (스타인웨이 갤러리 서울)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307734_261130_113426.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2026-12"
+      ],
+      "cast": "강동휘, 신은원, 김수연, 원재연",
+      "runtime": "1시간",
+      "ageLimit": "8세 이상",
+      "price": "전석 30,000원",
+      "timeGuide": "수요일(19:30)",
+      "producer": "(주)스테이지 원",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307734_202612080520389990.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017081"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF307325",
@@ -70488,7 +69598,7 @@
       "startDate": "2026-12-30",
       "endDate": "2026-12-30",
       "genre": "무용(서양/한국무용)",
-      "venue": "경기아트센터(구. 경기도문화의전당) (소극장)",
+      "venue": "경기아트센터(구. 경기도문화의전당)",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308465_261208_114045.gif",
       "openRun": false,
@@ -70685,7 +69795,7 @@
       "startDate": "2026-12-30",
       "endDate": "2026-12-30",
       "genre": "서양음악(클래식)",
-      "venue": "피오레아트앤엔터(피오레움) (공연장)",
+      "venue": "피오레아트앤엔터(피오레움)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308279_261207_110342.png",
       "openRun": false,
@@ -70787,7 +69897,7 @@
       "startDate": "2026-12-30",
       "endDate": "2026-12-30",
       "genre": "한국음악(국악)",
-      "venue": "서울돈화문국악당 (서울돈화문국악당)",
+      "venue": "서울돈화문국악당",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308300_261207_121904.jpg",
       "openRun": false,
@@ -72504,7 +71614,7 @@
       "startDate": "2026-12-31",
       "endDate": "2026-12-31",
       "genre": "서양음악(클래식)",
-      "venue": "남명아트홀 (남명아트홀)",
+      "venue": "남명아트홀",
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308421_261207_171945.png",
       "openRun": false,
@@ -72730,7 +71840,7 @@
       "startDate": "2027-01-01",
       "endDate": "2027-01-02",
       "genre": "대중음악",
-      "venue": "고척스카이돔 (고척스카이돔)",
+      "venue": "고척스카이돔",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308489_261208_134140.gif",
       "openRun": false,
@@ -72886,6 +71996,46 @@
         }
       ],
       "updatedAt": "2026-11-18 18:00:03.13037"
+    },
+    {
+      "id": "PF307359",
+      "title": "김경호 전국투어 콘서트: 발라드를 위한 時 [대구]",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "genre": "대중음악",
+      "venue": "대구보건대 인당아트홀 (대구보건대 인당아트홀)",
+      "sido": "대구",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307359_261208_171227.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-01"
+      ],
+      "cast": "김경호",
+      "runtime": "2시간",
+      "ageLimit": "8세 이상",
+      "price": "R석 110,000원, S석 99,000원",
+      "timeGuide": "토요일(15:00,18:30)",
+      "producer": "(주)좋은콘서트, (주)프로덕션이황, 굿초이스",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307359_202612080512270170.gif",
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307359_202612080512270351.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "NHN티켓링크",
+          "url": "http://www.ticketlink.co.kr/product/66186"
+        },
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1753288"
+        },
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014488"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF307934",
@@ -74205,7 +73355,7 @@
       "startDate": "2027-01-04",
       "endDate": "2027-01-04",
       "genre": "서양음악(클래식)",
-      "venue": "세종문화회관 (세종체임버홀)",
+      "venue": "세종문화회관",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308453_261208_111224.png",
       "openRun": false,
@@ -74235,7 +73385,7 @@
       "startDate": "2027-01-05",
       "endDate": "2027-01-05",
       "genre": "대중음악",
-      "venue": "아르코 꿈밭극장 (아르코꿈밭극장)",
+      "venue": "아르코 꿈밭극장",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308349_261207_141959.gif",
       "openRun": false,
@@ -74301,7 +73451,7 @@
       "startDate": "2027-01-05",
       "endDate": "2027-01-05",
       "genre": "서양음악(클래식)",
-      "venue": "세종문화회관 (세종체임버홀)",
+      "venue": "세종문화회관",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308464_261208_113830.png",
       "openRun": false,
@@ -74403,7 +73553,7 @@
       "startDate": "2027-01-05",
       "endDate": "2027-01-05",
       "genre": "서양음악(클래식)",
-      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "venue": "금호아트홀 연세",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308322_261207_132708.gif",
       "openRun": false,
@@ -74529,7 +73679,7 @@
       "startDate": "2027-01-06",
       "endDate": "2027-01-10",
       "genre": "연극",
-      "venue": "창작공간 BBB (창작공간 BBB)",
+      "venue": "창작공간 BBB",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308439_261208_103416.gif",
       "openRun": false,
@@ -74818,7 +73968,7 @@
       "startDate": "2027-01-07",
       "endDate": "2027-01-07",
       "genre": "복합",
-      "venue": "민속극장풍류 (민속극장풍류)",
+      "venue": "민속극장풍류",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308397_261207_155655.jpg",
       "openRun": false,
@@ -75025,7 +74175,7 @@
       "startDate": "2027-01-08",
       "endDate": "2027-01-08",
       "genre": "서양음악(클래식)",
-      "venue": "서울아트센터 (도암홀)",
+      "venue": "서울아트센터",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308462_261208_113153.gif",
       "openRun": false,
@@ -75087,7 +74237,7 @@
       "startDate": "2027-01-08",
       "endDate": "2027-03-01",
       "genre": "연극",
-      "venue": "여우별아트홀 (여우별아트홀)",
+      "venue": "여우별아트홀",
       "sido": "대구",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308474_261208_130149.jpg",
       "openRun": false,
@@ -75217,7 +74367,7 @@
       "startDate": "2027-01-08",
       "endDate": "2027-01-08",
       "genre": "대중음악",
-      "venue": "심심(XIMXIM)  (심심(XIMXIM) )",
+      "venue": "심심(XIMXIM)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308380_261207_152252.png",
       "openRun": false,
@@ -75706,7 +74856,7 @@
       "startDate": "2027-01-09",
       "endDate": "2027-01-09",
       "genre": "서커스/마술",
-      "venue": "용인문화예술원 (마루홀)",
+      "venue": "용인문화예술원",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308444_261208_105002.jpg",
       "openRun": false,
@@ -76213,7 +75363,7 @@
       "startDate": "2027-01-09",
       "endDate": "2027-01-09",
       "genre": "대중음악",
-      "venue": "KBS홀 [부산] (KBS홀 [부산])",
+      "venue": "KBS홀 [부산]",
       "sido": "부산",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308286_261207_112158.jpg",
       "openRun": false,
@@ -76811,7 +75961,7 @@
       "startDate": "2027-01-09",
       "endDate": "2027-01-09",
       "genre": "서양음악(클래식)",
-      "venue": "세종문화회관 (세종체임버홀)",
+      "venue": "세종문화회관",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307420_261208_100021.gif",
       "openRun": false,
@@ -76972,7 +76122,7 @@
       "startDate": "2027-01-09",
       "endDate": "2027-01-09",
       "genre": "뮤지컬",
-      "venue": "남동소래아트홀 (소래극장 (대공연장) )",
+      "venue": "남동소래아트홀",
       "sido": "인천",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308324_261207_133053.jpg",
       "openRun": false,
@@ -77195,7 +76345,7 @@
       "startDate": "2027-01-09",
       "endDate": "2027-03-07",
       "genre": "연극",
-      "venue": "상상아트홀 [대전] (상상아트홀 [대전] )",
+      "venue": "상상아트홀 [대전]",
       "sido": "대전",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308396_261207_155614.jpg",
       "openRun": false,
@@ -77289,7 +76439,7 @@
       "startDate": "2027-01-09",
       "endDate": "2027-01-09",
       "genre": "뮤지컬",
-      "venue": "오정아트홀 (오정아트홀)",
+      "venue": "오정아트홀",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308276_261207_104901.jpg",
       "openRun": false,
@@ -77449,7 +76599,7 @@
       "startDate": "2027-01-09",
       "endDate": "2027-01-09",
       "genre": "뮤지컬",
-      "venue": "포항문화예술회관 (대공연장)",
+      "venue": "포항문화예술회관",
       "sido": "경북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308288_261207_112509.jpg",
       "openRun": false,
@@ -78249,7 +77399,7 @@
       "startDate": "2027-01-10",
       "endDate": "2027-01-10",
       "genre": "대중음악",
-      "venue": "구름아래소극장 (구름아래소극장)",
+      "venue": "구름아래소극장",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308504_261208_140812.gif",
       "openRun": false,
@@ -78444,7 +77594,7 @@
       "startDate": "2027-01-12",
       "endDate": "2027-01-12",
       "genre": "대중음악",
-      "venue": "예스24 라이브홀 (구. 악스코리아) (예스24 라이브홀 (구. 악스코리아))",
+      "venue": "예스24 라이브홀 (구. 악스코리아)",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308455_261208_111802.jpg",
       "openRun": false,
@@ -78566,7 +77716,7 @@
       "startDate": "2027-01-13",
       "endDate": "2027-01-13",
       "genre": "서양음악(클래식)",
-      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "venue": "금호아트홀 연세",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308509_261208_142644.gif",
       "openRun": false,
@@ -78629,7 +77779,7 @@
       "startDate": "2027-01-13",
       "endDate": "2027-01-13",
       "genre": "서양음악(클래식)",
-      "venue": "예술의전당 [서울] (인춘아트홀)",
+      "venue": "예술의전당 [서울]",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308385_261207_153129.gif",
       "openRun": false,
@@ -78777,7 +77927,7 @@
       "startDate": "2027-01-14",
       "endDate": "2027-01-14",
       "genre": "서양음악(클래식)",
-      "venue": "강릉아트센터 (구. 강릉문화예술관) (사임당홀 (대공연장) )",
+      "venue": "강릉아트센터 (구. 강릉문화예술관)",
       "sido": "강원",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308331_261207_134003.jpg",
       "openRun": false,
@@ -78997,7 +78147,7 @@
       "startDate": "2027-01-14",
       "endDate": "2027-01-14",
       "genre": "서양음악(클래식)",
-      "venue": "GS칼텍스 예울마루 (대극장)",
+      "venue": "GS칼텍스 예울마루",
       "sido": "전남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308415_261207_164220.png",
       "openRun": false,
@@ -79028,7 +78178,7 @@
       "startDate": "2027-01-15",
       "endDate": "2027-01-15",
       "genre": "복합",
-      "venue": "강북문화예술회관 (강북소나무홀 (구.대공연장) )",
+      "venue": "강북문화예술회관",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308347_261207_141450.gif",
       "openRun": false,
@@ -79233,7 +78383,7 @@
       "startDate": "2027-01-15",
       "endDate": "2027-01-16",
       "genre": "연극",
-      "venue": "용인시평생학습관 (여성회관) (큰어울마당)",
+      "venue": "용인시평생학습관 (여성회관)",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308353_261207_142845.gif",
       "openRun": false,
@@ -79326,7 +78476,7 @@
       "startDate": "2027-01-15",
       "endDate": "2027-01-17",
       "genre": "대중음악",
-      "venue": "장충체육관 (장충체육관)",
+      "venue": "장충체육관",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308488_261208_133636.jpg",
       "openRun": false,
@@ -79676,7 +78826,7 @@
       "startDate": "2027-01-16",
       "endDate": "2027-01-16",
       "genre": "서양음악(클래식)",
-      "venue": "한국소리문화의전당 (연지홀)",
+      "venue": "한국소리문화의전당",
       "sido": "전북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308381_261207_152614.gif",
       "openRun": false,
@@ -79732,6 +78882,42 @@
         }
       ],
       "updatedAt": "2026-11-30 15:00:03.093967"
+    },
+    {
+      "id": "PF307159",
+      "title": "나는 이제 순교하러 간다: 오늘 우리의 마음에 다시 피어나다 [대구]",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-17",
+      "genre": "뮤지컬",
+      "venue": "대구범어대성당 (드망즈홀)",
+      "sido": "대구",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307159_261123_113927.jpg",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-01"
+      ],
+      "cast": "최우정, 이계훈, 박명선, 윤도현, 조용채, 박승득, 김문기 등",
+      "crew": "천정락, 전광우, 김영 등",
+      "runtime": "1시간 30분",
+      "ageLimit": "8세 이상",
+      "price": "전석 10,000원",
+      "timeGuide": "토요일(15:00,18:00), 일요일(14:00,17:00)",
+      "producer": "(주)교문, 대구가톨릭연극협회",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307159_202612080458499110.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "NHN티켓링크",
+          "url": "http://www.ticketlink.co.kr/product/67208"
+        },
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1783951"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF308159",
@@ -80238,7 +79424,7 @@
       "startDate": "2027-01-16",
       "endDate": "2027-01-17",
       "genre": "뮤지컬",
-      "venue": "남동소래아트홀 (소래극장 (대공연장) )",
+      "venue": "남동소래아트홀",
       "sido": "인천",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308284_261207_111723.gif",
       "openRun": false,
@@ -80480,7 +79666,7 @@
       "startDate": "2027-01-16",
       "endDate": "2027-01-16",
       "genre": "서양음악(클래식)",
-      "venue": "모스크바홀 (모스크바홀)",
+      "venue": "모스크바홀",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308514_261208_143656.png",
       "openRun": false,
@@ -80892,7 +80078,7 @@
       "startDate": "2027-01-16",
       "endDate": "2027-02-21",
       "genre": "연극",
-      "venue": "스튜디오 블루 (스튜디오 블루)",
+      "venue": "스튜디오 블루",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308498_261208_135826.jpg",
       "openRun": false,
@@ -81202,7 +80388,7 @@
       "startDate": "2027-01-16",
       "endDate": "2027-01-16",
       "genre": "서양음악(클래식)",
-      "venue": "예술의전당 [서울] (IBK챔버홀)",
+      "venue": "예술의전당 [서울]",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308358_261207_143555.gif",
       "openRun": false,
@@ -81581,6 +80767,35 @@
       "updatedAt": "2026-11-30 15:00:03.093967"
     },
     {
+      "id": "PF307782",
+      "title": "정글북 [부산]",
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "genre": "뮤지컬",
+      "venue": "부산민주공원 공연장 (큰방(중극장))",
+      "sido": "부산",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307782_261130_140524.jpg",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-01"
+      ],
+      "runtime": "50분",
+      "ageLimit": "전체 관람가",
+      "price": "1인권 판매석(예매가) 14,900원, 특가 판매석(예매가) 9,900원",
+      "timeGuide": "일요일(11:30,14:00)",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307782_202611300205249800.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1771798"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF303731",
       "title": "지브리 & 디즈니 영화음악 FESTA [전남 광주]",
       "startDate": "2027-01-17",
@@ -81616,7 +80831,7 @@
       "startDate": "2027-01-17",
       "endDate": "2027-01-17",
       "genre": "서양음악(클래식)",
-      "venue": "3.15아트센터 (대극장)",
+      "venue": "3.15아트센터",
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308387_261207_153834.gif",
       "openRun": false,
@@ -81647,7 +80862,7 @@
       "startDate": "2027-01-17",
       "endDate": "2027-01-17",
       "genre": "뮤지컬",
-      "venue": "시흥ABC행복학습센터 (ABC홀)",
+      "venue": "시흥ABC행복학습센터",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308485_261208_132656.jpg",
       "openRun": false,
@@ -81772,6 +80987,37 @@
         }
       ],
       "updatedAt": "2026-11-25 15:00:03.083677"
+    },
+    {
+      "id": "PF308409",
+      "title": "하원정 플루트 독주회",
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-18",
+      "genre": "서양음악(클래식)",
+      "venue": "세종문화회관 (세종체임버홀)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308409_261208_151722.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-01"
+      ],
+      "cast": "하원정, 이아람, 이지은, 김종구, 유효정",
+      "runtime": "1시간 30분",
+      "ageLimit": "7세 이상",
+      "price": "전석 20,000원",
+      "timeGuide": "월요일(19:30)",
+      "producer": "예인예술기획",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308409_202612080317220770.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37913&menuNo=200320"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF308094",
@@ -81935,7 +81181,7 @@
       "startDate": "2027-01-20",
       "endDate": "2027-01-20",
       "genre": "서양음악(클래식)",
-      "venue": "세종문화회관 (세종체임버홀)",
+      "venue": "세종문화회관",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308484_261208_132656.png",
       "openRun": false,
@@ -81996,7 +81242,7 @@
       "startDate": "2027-01-21",
       "endDate": "2027-01-31",
       "genre": "연극",
-      "venue": "드림시어터 [대학로] (소극장)",
+      "venue": "드림시어터 [대학로]",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308470_261208_123556.gif",
       "openRun": false,
@@ -82094,7 +81340,7 @@
       "startDate": "2027-01-21",
       "endDate": "2027-01-21",
       "genre": "서양음악(클래식)",
-      "venue": "예술의전당 [서울] (리사이틀홀)",
+      "venue": "예술의전당 [서울]",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308346_261207_141223.gif",
       "openRun": false,
@@ -82416,7 +81662,7 @@
       "startDate": "2027-01-22",
       "endDate": "2027-01-22",
       "genre": "서양음악(클래식)",
-      "venue": "경상남도문화예술회관 (대공연장)",
+      "venue": "경상남도문화예술회관",
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308298_261207_120539.gif",
       "openRun": false,
@@ -82720,7 +81966,7 @@
       "startDate": "2027-01-23",
       "endDate": "2027-01-31",
       "genre": "뮤지컬",
-      "venue": "나루아트센터 (대공연장)",
+      "venue": "나루아트센터",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308502_261208_140809.jpg",
       "openRun": false,
@@ -83019,7 +82265,7 @@
       "startDate": "2027-01-23",
       "endDate": "2027-01-24",
       "genre": "뮤지컬",
-      "venue": "신세계 문화홀 [센텀시티] (신세계 문화홀 [센텀시티])",
+      "venue": "신세계 문화홀 [센텀시티]",
       "sido": "부산",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308440_261208_103416.jpg",
       "openRun": false,
@@ -83084,7 +82330,7 @@
       "startDate": "2027-01-23",
       "endDate": "2027-01-24",
       "genre": "뮤지컬",
-      "venue": "한국만화박물관 (만화영화상영관)",
+      "venue": "한국만화박물관",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308342_261207_140406.jpg",
       "openRun": false,
@@ -83404,7 +82650,7 @@
       "startDate": "2027-01-23",
       "endDate": "2027-01-23",
       "genre": "뮤지컬",
-      "venue": "광주디자인센터 (이벤트홀)",
+      "venue": "광주디자인센터",
       "sido": "전남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308394_261207_155403.jpg",
       "openRun": false,
@@ -83433,7 +82679,7 @@
       "startDate": "2027-01-23",
       "endDate": "2027-01-24",
       "genre": "뮤지컬",
-      "venue": "성남아트리움 (구. 성남시민회관) (대극장)",
+      "venue": "성남아트리움 (구. 성남시민회관)",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308459_261208_112456.gif",
       "openRun": false,
@@ -83467,7 +82713,7 @@
       "startDate": "2027-01-23",
       "endDate": "2027-01-24",
       "genre": "서커스/마술",
-      "venue": "군산예술의전당 (대공연장)",
+      "venue": "군산예술의전당",
       "sido": "전북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308391_261207_154557.jpg",
       "openRun": false,
@@ -83679,6 +82925,35 @@
         }
       ],
       "updatedAt": "2026-12-02 15:00:03.111332"
+    },
+    {
+      "id": "PF308226",
+      "title": "코마의 어린왕자 [부산]",
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "genre": "연극",
+      "venue": "해운대문화회관 (해운홀)",
+      "sido": "부산",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308226_261204_142457.jpg",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-01"
+      ],
+      "runtime": "1시간 20분",
+      "ageLimit": "8세 이상",
+      "price": "전석 10,000원",
+      "timeGuide": "토요일(11:00,14:00)",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308226_202612040224573630.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "해운대문화회관",
+          "url": "https://hud.moonhwain.net:451/rsvc/rsv_pm.html?b_id=hud&p_idx=372&p_kind="
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF307704",
@@ -84115,7 +83390,7 @@
       "startDate": "2027-01-24",
       "endDate": "2027-01-24",
       "genre": "뮤지컬",
-      "venue": "전주학생교육문화관(전북교육문화회관) (공연장)",
+      "venue": "전주학생교육문화관(전북교육문화회관)",
       "sido": "전북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308354_261207_143123.jpg",
       "openRun": false,
@@ -84145,7 +83420,7 @@
       "startDate": "2027-01-24",
       "endDate": "2027-01-24",
       "genre": "뮤지컬",
-      "venue": "평촌아트홀 (평촌아트홀)",
+      "venue": "평촌아트홀",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308384_261207_153122.jpg",
       "openRun": false,
@@ -84893,7 +84168,7 @@
       "startDate": "2027-01-29",
       "endDate": "2027-01-30",
       "genre": "연극",
-      "venue": "J아트홀 (J아트홀)",
+      "venue": "J아트홀",
       "sido": "울산",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308283_261207_111655.gif",
       "openRun": false,
@@ -85296,7 +84571,7 @@
       "startDate": "2027-01-30",
       "endDate": "2027-01-30",
       "genre": "서커스/마술",
-      "venue": "다누림센터 (다누림홀)",
+      "venue": "다누림센터",
       "sido": "부산",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308304_261207_123711.png",
       "openRun": false,
@@ -85574,7 +84849,7 @@
       "startDate": "2027-01-30",
       "endDate": "2027-01-30",
       "genre": "대중음악",
-      "venue": "우송예술회관 (우송예술회관)",
+      "venue": "우송예술회관",
       "sido": "대전",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308369_261207_150327.jpg",
       "openRun": false,
@@ -85869,7 +85144,7 @@
       "startDate": "2027-01-30",
       "endDate": "2027-01-30",
       "genre": "서양음악(클래식)",
-      "venue": "일신홀 (일신홀)",
+      "venue": "일신홀",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308401_261207_161031.gif",
       "openRun": false,
@@ -85900,7 +85175,7 @@
       "startDate": "2027-01-30",
       "endDate": "2027-01-30",
       "genre": "뮤지컬",
-      "venue": "평택시남부문예회관 (대공연장)",
+      "venue": "평택시남부문예회관",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308492_261208_134614.jpg",
       "openRun": false,
@@ -85929,7 +85204,7 @@
       "startDate": "2027-01-30",
       "endDate": "2027-01-30",
       "genre": "서양음악(클래식)",
-      "venue": "하남문화예술회관 (검단홀(대극장))",
+      "venue": "하남문화예술회관",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308413_261207_163848.gif",
       "openRun": false,
@@ -86732,7 +86007,7 @@
       "startDate": "2027-02-13",
       "endDate": "2027-02-13",
       "genre": "서양음악(클래식)",
-      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "venue": "금호아트홀 연세",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308449_261208_110846.gif",
       "openRun": false,
@@ -87046,7 +86321,7 @@
       "startDate": "2027-02-13",
       "endDate": "2027-02-13",
       "genre": "뮤지컬",
-      "venue": "이천아트홀 (대공연장)",
+      "venue": "이천아트홀",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308434_261208_102104.gif",
       "openRun": false,
@@ -87156,7 +86431,7 @@
       "startDate": "2027-02-13",
       "endDate": "2027-02-13",
       "genre": "뮤지컬",
-      "venue": "청주아트홀 (구. 청주시민회관) (청주아트홀 (구. 청주시민회관) )",
+      "venue": "청주아트홀 (구. 청주시민회관)",
       "sido": "충북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308311_261207_130223.jpg",
       "openRun": false,
@@ -87219,7 +86494,7 @@
       "startDate": "2027-02-13",
       "endDate": "2027-02-14",
       "genre": "뮤지컬",
-      "venue": "경기아트센터(구. 경기도문화의전당) (대극장)",
+      "venue": "경기아트센터(구. 경기도문화의전당)",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308429_261208_100747.gif",
       "openRun": false,
@@ -87383,7 +86658,7 @@
       "startDate": "2027-02-14",
       "endDate": "2027-02-14",
       "genre": "서양음악(클래식)",
-      "venue": "포항문화예술회관 (소공연장)",
+      "venue": "포항문화예술회관",
       "sido": "경북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308289_261207_112957.gif",
       "openRun": false,
@@ -87571,7 +86846,7 @@
       "startDate": "2027-02-20",
       "endDate": "2027-02-20",
       "genre": "서양음악(클래식)",
-      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "venue": "금호아트홀 연세",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308424_261207_173523.gif",
       "openRun": false,
@@ -87642,7 +86917,7 @@
       "startDate": "2027-02-20",
       "endDate": "2027-02-20",
       "genre": "뮤지컬",
-      "venue": "안동시청 대동관(구. 안동시민회관) (영남홀(대공연장))",
+      "venue": "안동시청 대동관(구. 안동시민회관)",
       "sido": "경북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308378_261207_152013.jpg",
       "openRun": false,
@@ -87677,7 +86952,7 @@
       "startDate": "2027-02-20",
       "endDate": "2027-02-21",
       "genre": "대중음악",
-      "venue": "고려대학교 화정체육관 (주경기장)",
+      "venue": "고려대학교 화정체육관",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308278_261207_110138.gif",
       "openRun": false,
@@ -87712,7 +86987,7 @@
       "startDate": "2027-02-20",
       "endDate": "2027-02-21",
       "genre": "뮤지컬",
-      "venue": "대전평송청소년문화센터 (어울림홀(소극장))",
+      "venue": "대전평송청소년문화센터",
       "sido": "대전",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308306_261207_124439.jpg",
       "openRun": false,
@@ -87808,7 +87083,7 @@
       "startDate": "2027-02-20",
       "endDate": "2027-02-20",
       "genre": "서양음악(클래식)",
-      "venue": "KBS홀 [별관] (공개홀)",
+      "venue": "KBS홀 [별관]",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308460_261208_112455.gif",
       "openRun": false,
@@ -88034,6 +87309,42 @@
       "updatedAt": "2026-11-24 15:00:03.04272"
     },
     {
+      "id": "PF306907",
+      "title": "아름다운 목요일 베토벤의 시간, 베토벤 피아노 삼중주 전곡 Ⅲ. 임지영 & 문태국 & 김도현 Piano Trio",
+      "startDate": "2027-02-25",
+      "endDate": "2027-02-25",
+      "genre": "서양음악(클래식)",
+      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306907_261208_171924.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-02"
+      ],
+      "cast": "임지영, 문태국, 김도현",
+      "runtime": "2시간",
+      "ageLimit": "8세 이상",
+      "price": "전석 50,000원",
+      "timeGuide": "목요일(19:30)",
+      "producer": "금호문화재단",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306907_202611180541093161.jpg",
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306907_202611180541093100.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "금호아트홀(금호아시아나문화재단)",
+          "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=26001"
+        },
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016342"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF306168",
       "title": "앰비규어스댄스컴퍼니, 세 개의 심장: 더 벨트",
       "startDate": "2027-02-26",
@@ -88161,7 +87472,7 @@
       "startDate": "2027-02-27",
       "endDate": "2027-02-27",
       "genre": "뮤지컬",
-      "venue": "청주아트홀 (구. 청주시민회관) (청주아트홀 (구. 청주시민회관) )",
+      "venue": "청주아트홀 (구. 청주시민회관)",
       "sido": "충북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308309_261207_125845.jpg",
       "openRun": false,
@@ -88313,7 +87624,7 @@
       "startDate": "2027-02-27",
       "endDate": "2027-02-27",
       "genre": "대중음악",
-      "venue": "청주예술의전당 (대공연장)",
+      "venue": "청주예술의전당",
       "sido": "충북",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308482_261208_132142.jpg",
       "openRun": false,
@@ -88470,7 +87781,7 @@
       "startDate": "2027-02-28",
       "endDate": "2027-02-28",
       "genre": "서양음악(클래식)",
-      "venue": "서귀포예술의전당 (대극장)",
+      "venue": "서귀포예술의전당",
       "sido": "제주",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308481_261208_131941.gif",
       "openRun": false,
@@ -88594,7 +87905,7 @@
       "startDate": "2027-03-06",
       "endDate": "2027-03-06",
       "genre": "서커스/마술",
-      "venue": "울산문화예술회관 (소공연장)",
+      "venue": "울산문화예술회관",
       "sido": "울산",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308393_261207_154936.png",
       "openRun": false,
@@ -88723,7 +88034,7 @@
       "startDate": "2027-03-13",
       "endDate": "2027-03-13",
       "genre": "서양음악(클래식)",
-      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "venue": "금호아트홀 연세",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308318_261207_131817.gif",
       "openRun": false,
@@ -89152,6 +88463,41 @@
       "updatedAt": "2026-10-15 15:00:00.138748"
     },
     {
+      "id": "PF306865",
+      "title": "아름다운 목요일 금호 Exclusive, 루이스 클라렛 Cello",
+      "startDate": "2027-03-25",
+      "endDate": "2027-03-25",
+      "genre": "서양음악(클래식)",
+      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306865_261208_174116.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-03"
+      ],
+      "cast": "루이스 클라렛, 박영성",
+      "runtime": "2시간",
+      "ageLimit": "8세 이상",
+      "price": "R석 100,000원, S석 90,000원",
+      "timeGuide": "목요일(19:30)",
+      "producer": "금호문화재단",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306865_202611180359577630.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "금호아트홀(금호아시아나문화재단)",
+          "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25988&s_idx=11&vwY=2026&vwM=&se_idx="
+        },
+        {
+          "name": "놀유니버스",
+          "url": "https://nol.yanolja.com/ticket/products/26016379"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF306086",
       "title": "살롱 드 국악 시리즈 Ⅰ, 신승태",
       "startDate": "2027-03-26",
@@ -89387,7 +88733,7 @@
       "startDate": "2027-03-27",
       "endDate": "2027-03-27",
       "genre": "서양음악(클래식)",
-      "venue": "통영국제음악당 (콘서트홀)",
+      "venue": "통영국제음악당",
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308500_261208_140117.jpg",
       "openRun": false,
@@ -89487,7 +88833,7 @@
       "startDate": "2027-03-28",
       "endDate": "2027-03-28",
       "genre": "대중음악",
-      "venue": "제주아트센터 (대극장)",
+      "venue": "제주아트센터",
       "sido": "제주",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308438_261208_103334.jpg",
       "openRun": false,
@@ -89519,7 +88865,7 @@
       "startDate": "2027-03-28",
       "endDate": "2027-03-28",
       "genre": "서양음악(클래식)",
-      "venue": "통영국제음악당 (콘서트홀)",
+      "venue": "통영국제음악당",
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308494_261208_135332.jpg",
       "openRun": false,
@@ -89543,6 +88889,35 @@
         }
       ],
       "updatedAt": "2026-12-08 15:00:03.080306"
+    },
+    {
+      "id": "PF308519",
+      "title": "통영국제음악제, 노부스 콰르텟",
+      "startDate": "2027-03-29",
+      "endDate": "2027-03-29",
+      "genre": "서양음악(클래식)",
+      "venue": "통영국제음악당 (콘서트홀)",
+      "sido": "경남",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308519_261208_150540.jpg",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-03"
+      ],
+      "ageLimit": "8세 이상",
+      "price": "A석 50,000원, B석 30,000원",
+      "timeGuide": "월요일(21:30)",
+      "producer": "(재) 통영국제음악재단",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308519_202612080305405380.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017460"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF308166",
@@ -89674,7 +89049,7 @@
       "startDate": "2027-04-01",
       "endDate": "2027-04-01",
       "genre": "한국음악(국악)",
-      "venue": "통영국제음악당 (콘서트홀)",
+      "venue": "통영국제음악당",
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308497_261208_135630.jpg",
       "openRun": false,
@@ -89705,7 +89080,7 @@
       "startDate": "2027-04-01",
       "endDate": "2027-04-01",
       "genre": "서양음악(클래식)",
-      "venue": "통영국제음악당 (콘서트홀)",
+      "venue": "통영국제음악당",
       "sido": "경남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308512_261208_143102.jpg",
       "openRun": false,
@@ -89788,6 +89163,36 @@
         }
       ],
       "updatedAt": "2026-11-10 15:00:03.058793"
+    },
+    {
+      "id": "PF306022",
+      "title": "한국 가곡 콘서트: 가장 아름다운 노래 [부산]",
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-03",
+      "genre": "서양음악(클래식)",
+      "venue": "부산문화회관 (대극장)",
+      "sido": "부산",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306022_261111_102254.jpg",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-04"
+      ],
+      "cast": "이동규, 이해원, 노현우, 문재원, 김대연",
+      "runtime": "1시간 30분",
+      "ageLimit": "만 6세 이상",
+      "price": "R석 70,000원, S석 50,000원, A석 30,000원",
+      "timeGuide": "토요일(17:00)",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306022_202611111022544640.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "부산문화/시민회관((재)부산문화회관)",
+          "url": "http://www.bscc.or.kr/01_perfor/?mcode=0401010200&mode=2&no=26905"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF306609",
@@ -89886,6 +89291,37 @@
         }
       ],
       "updatedAt": "2026-11-16 18:00:03.025754"
+    },
+    {
+      "id": "PF306862",
+      "title": "아름다운 목요일 The Seasons 사계, 봄: 안종도 Piano",
+      "startDate": "2027-04-15",
+      "endDate": "2027-04-15",
+      "genre": "서양음악(클래식)",
+      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306862_261127_160542.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-04"
+      ],
+      "cast": "안종도",
+      "runtime": "2시간",
+      "ageLimit": "8세 이상",
+      "price": "전석 50,000원",
+      "timeGuide": "목요일(19:30)",
+      "producer": "금호문화재단",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306862_202611180354455050.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "금호아트홀(금호아시아나문화재단)",
+          "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=26010&s_idx=11&vwY=2026&vwM=&se_idx="
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF306139",
@@ -90100,7 +89536,7 @@
       "startDate": "2027-04-24",
       "endDate": "2027-04-24",
       "genre": "서커스/마술",
-      "venue": "광양시문화예술회관 (대공연장)",
+      "venue": "광양시문화예술회관",
       "sido": "전남",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308316_261207_131321.png",
       "openRun": false,
@@ -90164,7 +89600,7 @@
       "startDate": "2027-05-08",
       "endDate": "2027-05-08",
       "genre": "뮤지컬",
-      "venue": "수원청소년문화센터 (온누리아트홀)",
+      "venue": "수원청소년문화센터",
       "sido": "경기",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308329_261207_133635.png",
       "openRun": false,
@@ -90416,6 +89852,71 @@
       "updatedAt": "2026-11-30 15:00:03.093967"
     },
     {
+      "id": "PF306884",
+      "title": "아름다운 목요일 금호라이징스타, 손세혁 Piano",
+      "startDate": "2027-05-27",
+      "endDate": "2027-05-27",
+      "genre": "서양음악(클래식)",
+      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306884_261208_174323.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-05"
+      ],
+      "cast": "손세혁",
+      "runtime": "2시간",
+      "ageLimit": "8세 이상",
+      "price": "전석 40,000원",
+      "timeGuide": "목요일(19:30)",
+      "producer": "금호문화재단",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306884_202611180433559020.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "금호아트홀(금호아시아나문화재단)",
+          "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25996&s_idx=11&vwY=2026&vwM=&se_idx="
+        },
+        {
+          "name": "놀유니버스",
+          "url": "https://nol.yanolja.com/ticket/products/26016369"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
+      "id": "PF306054",
+      "title": "신창용 피아노 리사이틀 [부산]",
+      "startDate": "2027-05-28",
+      "endDate": "2027-05-28",
+      "genre": "서양음악(클래식)",
+      "venue": "부산문화회관 (대극장)",
+      "sido": "부산",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306054_261111_113059.jpg",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-05"
+      ],
+      "cast": "신창용",
+      "runtime": "1시간 30분",
+      "ageLimit": "만 6세 이상",
+      "price": "R석 70,000원, S석 50,000원, A석 30,000원",
+      "timeGuide": "금요일(19:30)",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306054_202612080514037630.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "부산문화/시민회관((재)부산문화회관)",
+          "url": "http://www.bscc.or.kr/01_perfor/?mcode=0401010200&mode=2&no=26911"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF306638",
       "title": "NT Live, 진지함의 중요성",
       "startDate": "2027-05-28",
@@ -90605,6 +90106,41 @@
         }
       ],
       "updatedAt": "2026-11-16 18:00:03.025754"
+    },
+    {
+      "id": "PF306867",
+      "title": "아름다운 목요일 금호 Exclusive, 마르틴 헬름헨 Piano",
+      "startDate": "2027-06-17",
+      "endDate": "2027-06-17",
+      "genre": "서양음악(클래식)",
+      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306867_261208_174520.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-06"
+      ],
+      "cast": "마르틴 헬름헨",
+      "runtime": "2시간",
+      "ageLimit": "8세 이상",
+      "price": "R석 80,000원, S석 70,000원",
+      "timeGuide": "목요일(19:30)",
+      "producer": "금호문화재단",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306867_202611180404349560.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "금호아트홀(금호아시아나문화재단)",
+          "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25989&s_idx=11&vwY=2026&vwM=&se_idx="
+        },
+        {
+          "name": "놀유니버스",
+          "url": "https://nol.yanolja.com/ticket/products/26016373"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
     },
     {
       "id": "PF306173",
@@ -90963,6 +90499,41 @@
       "updatedAt": "2026-11-18 18:00:03.13037"
     },
     {
+      "id": "PF306859",
+      "title": "아름다운 목요일 The Seasons 사계, 가을: 한지호 Piano",
+      "startDate": "2027-09-30",
+      "endDate": "2027-09-30",
+      "genre": "서양음악(클래식)",
+      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306859_261208_174920.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-09"
+      ],
+      "cast": "한지호",
+      "runtime": "2시간",
+      "ageLimit": "8세 이상",
+      "price": "전석 50,000원",
+      "timeGuide": "목요일(19:30)",
+      "producer": "금호문화재단",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306859_202611180344280290.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "금호아트홀(금호아시아나문화재단)",
+          "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=26012&s_idx=11&vwY=2026&vwM=&se_idx="
+        },
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016350"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF306883",
       "title": "아름다운 목요일 금호솔로이스츠, 금호솔로이스츠 curated by 김재영 Violin",
       "startDate": "2027-10-07",
@@ -90999,7 +90570,7 @@
       "startDate": "2027-10-20",
       "endDate": "2027-10-20",
       "genre": "서양음악(클래식)",
-      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "venue": "금호아트홀 연세",
       "sido": "서울",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308405_261207_162032.gif",
       "openRun": false,
@@ -91056,6 +90627,41 @@
       "updatedAt": "2026-11-27 18:00:03.195837"
     },
     {
+      "id": "PF306870",
+      "title": "아름다운 목요일 금호 Exclusive, 모차르트 플러스 Ⅲ. 폴 루이스 Piano",
+      "startDate": "2027-10-27",
+      "endDate": "2027-10-27",
+      "genre": "서양음악(클래식)",
+      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306870_261208_174724.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-10"
+      ],
+      "cast": "폴 루이스",
+      "runtime": "2시간",
+      "ageLimit": "8세 이상",
+      "price": "R석 80,000원, S석 70,000원",
+      "timeGuide": "수요일(19:30)",
+      "producer": "금호문화재단",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306870_202611180409399950.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "금호아트홀(금호아시아나문화재단)",
+          "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25992&s_idx=11&vwY=2026&vwM=&se_idx="
+        },
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016378"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF306872",
       "title": "아름다운 목요일 금호 Exclusive, 모차르트 플러스 Ⅳ. 폴 루이스 Piano",
       "startDate": "2027-10-28",
@@ -91091,6 +90697,41 @@
       "updatedAt": "2026-12-02 15:00:03.111332"
     },
     {
+      "id": "PF306860",
+      "title": "아름다운 목요일 The Seasons 사계, 겨울: 신창용 Piano",
+      "startDate": "2027-11-04",
+      "endDate": "2027-11-04",
+      "genre": "서양음악(클래식)",
+      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306860_261208_175117.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-11"
+      ],
+      "cast": "신창용",
+      "runtime": "2시간",
+      "ageLimit": "8세 이상",
+      "price": "전석 50,000원",
+      "timeGuide": "목요일(19:30)",
+      "producer": "금호문화재단",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306860_202611180349028360.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "금호아트홀(금호아시아나문화재단)",
+          "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=26013&s_idx=11&vwY=2026&vwM=&se_idx="
+        },
+        {
+          "name": "놀유니버스",
+          "url": "https://nol.yanolja.com/ticket/products/26016346"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
       "id": "PF306894",
       "title": "아름다운 목요일 베토벤의 시간, 김태형 Piano",
       "startDate": "2027-11-11",
@@ -91124,6 +90765,76 @@
         }
       ],
       "updatedAt": "2026-12-02 15:00:03.111332"
+    },
+    {
+      "id": "PF306891",
+      "title": "아름다운 목요일 금호아트홀 상주음악가, 금호아트홀 상주음악가 바이올리니스트 유다윤: Ⅳ. Obsession 강박",
+      "startDate": "2027-11-18",
+      "endDate": "2027-11-18",
+      "genre": "서양음악(클래식)",
+      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306891_261208_175426.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-11"
+      ],
+      "cast": "유다윤, 김다미",
+      "runtime": "2시간",
+      "ageLimit": "8세 이상",
+      "price": "전석 40,000원",
+      "timeGuide": "목요일(19:30)",
+      "producer": "금호문화재단",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306891_202611180448389990.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "NHN티켓링크",
+          "url": "https://www.ticketlink.co.kr/product/67005"
+        },
+        {
+          "name": "금호아트홀(금호아시아나문화재단)",
+          "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25987"
+        },
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016371"
+        }
+      ],
+      "updatedAt": "2026-12-08 18:00:03.10393"
+    },
+    {
+      "id": "PF306916",
+      "title": "아름다운 목요일 스페이스, 금호체임버뮤직소사이어티 Ⅱ",
+      "startDate": "2027-12-09",
+      "endDate": "2027-12-09",
+      "genre": "서양음악(클래식)",
+      "venue": "금호아트홀 연세 (금호아트홀 연세)",
+      "sido": "서울",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306916_261118_182129.gif",
+      "openRun": false,
+      "state": "공연예정",
+      "months": [
+        "2027-12"
+      ],
+      "cast": "윤혜리, 이윤정, 채재일, 곽정선, 김홍박, 오윤주, 백주영 등",
+      "runtime": "2시간",
+      "ageLimit": "만 7세 이상",
+      "price": "전석 60,000원",
+      "timeGuide": "목요일(19:30)",
+      "producer": "금호문화재단",
+      "introImages": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306916_202611180621299500.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "금호아트홀(금호아시아나문화재단)",
+          "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=26009"
+        }
+      ],
+      "updatedAt": "2026-11-19 15:00:03.237592"
     }
   ]
 }
