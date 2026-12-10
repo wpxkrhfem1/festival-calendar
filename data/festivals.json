@@ -1,9 +1,9 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-09T04:01:31.657Z",
+    "fetchedAt": "2026-12-10T08:06:08.063Z",
     "rangeStart": "2026-01-01",
     "rangeEnd": "2027-12-31",
-    "count": 883,
+    "count": 885,
     "source": "한국관광공사 TourAPI 4.0 (KorService2/searchFestival2)"
   },
   "festivals": [
@@ -29882,6 +29882,47 @@
       ]
     },
     {
+      "id": "1139979",
+      "title": "논산양촌곶감축제",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-13",
+      "sido": "충남",
+      "sigungu": "논산시",
+      "address": "충청남도 논산시 양촌면 양촌리 454 양촌면 양촌리 체육공원",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image3_1.JPG",
+      "tel": "041-730-2982, 2952, 2928",
+      "homepage": "https://www.nonsan.go.kr",
+      "overview": "2026 제24회 논산양촌곶감축제는 2026년 12월 11일(금)부터 13일(일)까지 3일간 충청남도 논산시 양촌면 양촌리 체육공원 일원에서 개최되는 겨울 축제이다. '양촌곶감, 고향을 잇다'를 주제로 열리는 이번 축제는 청정한 자연환경과 지역 농가의 정성으로 만들어진 양촌곶감의 우수한 품질과 깊은 풍미를 널리 알리기 위해 마련된 행사이다. 양촌곶감은 지역의 자연환경과 전통적인 생산 과정을 바탕으로 만들어지는 논산의 대표 특산물이며, 지역 농업과 고유한 먹거리 문화를 보여주는 중요한 자원이다. 축제에서는 양촌곶감의 다양한 매력과 지역 특산물의 가치를 만나볼 수 있으며, 양촌 지역의 특색을 담은 축제 프로그램도 함께 경험할 수 있는 자리이다. 운영시간은 행사 기간 매일 오전 10시부터 오후 6시까지이며, 겨울철 양촌의 풍경과 지역의 문화를 함께 즐길 수 있는 지역 대표 축제이다.",
+      "tags": [
+        "먹거리",
+        "겨울"
+      ],
+      "months": [
+        "2026-12"
+      ],
+      "lng": 127.2473630035,
+      "lat": 36.1292554317,
+      "modifiedTime": "20261210090633",
+      "place": "양촌면 양촌리 체육공원",
+      "playtime": "10:00~18:00",
+      "fee": "무료 (일부 체험 프로그램 유료)",
+      "sponsor": "논산시 / (재)논산문화관광재단",
+      "program": "- 여유롭게 고르고 편안하게 즐기는 「양촌곶감마켓」\n- 개.폐막식 축하공연\n- 양촌곶감의 설렘을 전하는 「곶감쇼」\n- 곶감으로 밝히는 「LED 경관 포토존」\n- 추위는 덜고, 겨울의 맛은 더하는 「양촌곶감 다이닝 존」\n- 먹고 쉬며 즐기는 「곶감 피크닉 존」\n- 골라먹는 즐거움이 더해지는 「곶감 푸드트럭 존」\n- 다채로운 상품과 체험을 만나는 「기타 상설부스 존」",
+      "photos": [
+        "https://tong.visitkorea.or.kr/cms/resource/33/4167633_image2_1.png",
+        "https://tong.visitkorea.or.kr/cms/resource/34/4167634_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/35/4167635_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/32/4167632_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/31/4167631_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/30/4167630_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/29/4167629_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/28/4167628_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/27/4167627_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/25/4167625_image2_1.JPG"
+      ]
+    },
+    {
       "id": "3073454",
       "title": "서울라이트 광화문",
       "startDate": "2026-12-11",
@@ -29914,6 +29955,44 @@
         "https://tong.visitkorea.or.kr/cms/resource/52/4187852_image2_1.png",
         "https://tong.visitkorea.or.kr/cms/resource/54/4187854_image2_1.png",
         "https://tong.visitkorea.or.kr/cms/resource/55/4187855_image2_1.png"
+      ]
+    },
+    {
+      "id": "1095732",
+      "title": "서울빛초롱축제",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-31",
+      "sido": "서울",
+      "sigungu": "중구",
+      "address": "서울특별시 중구 태평로1가 1 청계천(청계광장 ~ 삼일교)",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image2_1.jpg",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image3_1.jpg",
+      "tel": "02-3788-8168",
+      "homepage": "http://stolantern.com",
+      "overview": "서울빛초롱축제는 2009년부터 시작하여 18회차를 맞이하며, 최근 3년 평균 방문객 수가 340만명에 달하는 서울 대표 야간 빛 축제이다. 특히 2026 서울빛초롱축제는 “서울의 낭만: 빛의 교향곡”을 주제로 청계천 일대(청계광장~삼일교)에서 펼쳐진다.\n\n전시 구역은 ▲1구역 ‘한양서곡’ ▲2구역 ‘아날로그 랩소디’ ▲3구역 ‘네온 소나타’ ▲4구역 ‘빛의 환상곡’으로 나뉘어 구역마다 차별화된 연출을 선보인다. 한지 등(燈)과 미디어아트 등 다채로운 빛 조형물 전시를 비롯해 체험 및 이벤트 프로그램까지 화려한 볼거리를 제공한다.\n\n본 행사는 2026년 12월 11일(금)부터 2027년 1월 31일(일)까지 진행되며, 관람 시간은 매일 18시부터 23시까지이다.",
+      "tags": [
+        "불꽃/야경",
+        "겨울"
+      ],
+      "months": [
+        "2026-12",
+        "2027-01"
+      ],
+      "lng": 126.977633,
+      "lat": 37.569204,
+      "modifiedTime": "20261210090633",
+      "place": "청계천(청계광장 ~ 삼일교)",
+      "playtime": "18:00~23:00",
+      "fee": "무료",
+      "sponsor": "서울관광재단",
+      "program": "전통한지 등(燈), 미디어아트 중심의 빛 조형물 전시, 체험 프로그램 운영",
+      "photos": [
+        "https://tong.visitkorea.or.kr/cms/resource/39/4147239_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/82/4154282_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/36/4147236_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/34/4147234_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/33/4147233_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/32/4147232_image2_1.jpg"
       ]
     },
     {
@@ -30783,12 +30862,12 @@
       "endDate": "2027-01-31",
       "sido": "강원",
       "sigungu": "평창군",
-      "address": "강원특별자치도 평창군 진부면 경강로 3562",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/81/4002581_image2_1.jpg",
-      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/81/4002581_image3_1.jpg",
+      "address": "강원특별자치도 평창군 진부면 경강로 3562 진부면 오대천 평창송어축제장",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/08/4234408_image2_1.JPG",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/08/4234408_image3_1.JPG",
       "tel": "033-336-4000",
-      "homepage": "https://www.festival700.or.kr",
-      "overview": "*하기 축제 내용은 2026년 축제 내용으로, 2027년도 축제 내용은 업데이트 중에 있습니다*우리 조상들은 매년 겨울이 되면 눈이 많이 내려 옆집까지 서로 줄을 메어놓고, 그 줄을 따라 눈 터널을 만들어 왕래를 하였고, 차가운 강바람에 개여울이 일찍 합강(合江)되면 강속의 큰 바위를 망치로 두드려 겨울 물고기를 사냥해서 한끼니를 때우던 그 어렵던 시절이 있었다. 바로 이곳에 우리 선조들의 삶의 핍박을 축제로 승화시켜 눈과, 얼음, 송어가 함께하는 겨울이야기 라는 주제로 매년 12월말부터 1월말까지 평창송어축제가 한마당 펼쳐진다. 얼음 위에서 보면 오대천에서 노니는 어류가 투명하게 보이는 가운데 송어낚시의 짜릿한 손맛을 느끼며 다양한 겨울체험 행사와 함께 진정한 겨울축제의 즐거움을 함께 느낄 수 있다.",
+      "homepage": "https://festival700.or.kr/",
+      "overview": "*하기 축제 먹거리 내용은 2026년 축제 내용으로, 2027년도 축제 먹거리 내용은 업데이트 중에 있습니다*한강 최상류 지역인 평창군 진부면은 겨울이 가장 먼저 찾아오는 곳이자 한강의 최상류인 오대천이 흐르는 곳이다. 1급수가 흐르는 오대천과 해발 1,000M 이상의 고봉들이 즐비한 자연환경을 갖춘 청정 지역이다. 대한민국 대표 겨울 축제인 평창송어축제는 얼음이 가장 먼저 어는 자연환경과 '대한민국 최초 송어 양식지, 평창'이라는 역사를 결합해 태어나 20여 년 동안 국민의 사랑을 받아왔다. 송어 얼음낚시와 송어 맨손 잡기 등 송어 잡기와 스노우래프팅, 눈썰매, 아르고, 얼음 카트 등의 겨울 레포츠를 즐길 수 있다. 특히 직접 잡은 송어로 즐기는 싱싱한 송어회와 송어구이를 경험할 수 있고 다양한 강원도 산간 향토 음식도 맛볼 수 있는 데다 오대산과 대관령 고원지대의 겨울 풍경 여행까지 겸할 수 있어 인기가 높다. 매년 20만 명 이상이 찾는 겨울이면 평창송어축제를 찾는다. 인근의 스키장과 오대산 전나무 숲과 대관령의 눈꽃 구경을 겸해 찾는다면 일생을 잊지 못할 추억을 남길 수 있다.",
       "tags": [
         "먹거리",
         "겨울"
@@ -30798,23 +30877,22 @@
       ],
       "lng": 128.5569912325,
       "lat": 37.633179513,
-      "modifiedTime": "20261207092322",
-      "place": "평창송어축제장",
-      "playtime": "09:00 ~ 17:00",
+      "modifiedTime": "20261210090633",
+      "place": "진부면 오대천 평창송어축제장",
+      "playtime": "09:00~17:00",
       "fee": "유료",
       "sponsor": "평창송어축제위원회",
-      "program": "얼음낚시, 텐트낚시, 어린이낚시터, 황금송어맨손잡기, 얼음광장체험놀이(눈썰매, 스노우래프팅, 얼음자전거, 아르고탑승체험, 스케이트등)\n* 이용요금\n텐트낚시(종합권) 49,000원 / 텐트낚시 초등학생(종합권) 43,000원\n텐트낚시 39,000원 / 텐트낚시 초등학생 30,000원\n얼음낚시(종합권) 43,000원 / 얼음낚시 초등학생(종합권) 35,000원\n얼음낚시 25,000원 / 얼음낚시 초등학생 20,000원\n실내낚시 20,000원 / 맨손잡기 20,000원\n놀이시설(종합권) 30,000원 / 산송어 20,000원",
+      "program": "1. 송어잡기\n- 송어 얼음낚시, 송어 텐트낚시, 맨손잡기, 실내낚시\n2. 겨울레포츠\n- 눈썰매, 회전눈썰매, 스노우래프팅, 얼음카트, 범퍼카, 얼음자전거, 전통썰매\n3. 부대프로그램\n- 통기타 공연\n4. 소비자 참여 프로그램\n- 송어낚시대회(매주 토, 일요일), 보이는라디오\n5. 기타 내용\n- 다양한 공연, 황금송어잡기\n\n[이용요금]\n송어 얼음낚시 : 25,000원\n송어 얼음낚시+ 놀이시설 종합(원) : 43,000원\n송어 텐트낚시 : 43,000원 (예약만 가능)\n송어 텐트낚시+ 놀이시설 종합(원) : 49,000원(예약만 가능)\n송어 맨손잡기 : 20,000원\n송어 실내낚시 : 20,000원\n놀이시설 종합 : 28,000원 (눈썰매, 스노우래프팅, 아르고, 얼음자전거, 범퍼카, 얼음카트 각 8000원)",
       "photos": [
-        "https://tong.visitkorea.or.kr/cms/resource/82/4002582_image2_1.jpg",
         "https://tong.visitkorea.or.kr/cms/resource/67/4187867_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/84/4002584_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/85/4002585_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/83/4002583_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/80/4002580_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/79/4002579_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/76/4002576_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/77/4002577_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/78/4002578_image2_1.jpg"
+        "https://tong.visitkorea.or.kr/cms/resource/10/4234410_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/15/4234415_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/14/4234414_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/12/4234412_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/13/4234413_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/11/4234411_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/09/4234409_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/07/4234407_image2_1.JPG"
       ]
     },
     {
