@@ -1,9 +1,9 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-17T22:40:47.487Z",
+    "fetchedAt": "2026-12-20T22:09:28.773Z",
     "rangeStart": "2026-01-01",
     "rangeEnd": "2027-12-31",
-    "count": 884,
+    "count": 886,
     "source": "한국관광공사 TourAPI 4.0 (KorService2/searchFestival2)"
   },
   "festivals": [
@@ -4210,7 +4210,7 @@
       ],
       "lng": 126.5432800594,
       "lat": 35.3753770717,
-      "modifiedTime": "20260608175155",
+      "modifiedTime": "20261220013004",
       "place": "고창군 공음면 학원농장 일원",
       "playtime": "09:00~18:00",
       "fee": "부분유료(주차요금 1만원, 지역화폐로 전액 환급, 보리밭 사잇길 체험료 3,000원)",
@@ -4218,10 +4218,10 @@
       "program": "1. 개막행사 : 식전공연, 축하공연 등\n2. 문화공연 : 보리밭 농악 거리공연, 보리밭 사잇길 버스킹 공연 등\n3. 이벤트 행사 : 유네스코 지정 7개 \"보물을 찾아라\", SNS 홍보 이벤트 등",
       "photos": [
         "https://tong.visitkorea.or.kr/cms/resource/73/4041273_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/06/4072006_image2_1.jpg",
         "https://tong.visitkorea.or.kr/cms/resource/02/4072002_image2_1.JPG",
-        "https://tong.visitkorea.or.kr/cms/resource/03/4072003_image2_1.JPG",
         "https://tong.visitkorea.or.kr/cms/resource/05/4072005_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/06/4072006_image2_1.jpg"
+        "https://tong.visitkorea.or.kr/cms/resource/03/4072003_image2_1.JPG"
       ]
     },
     {
@@ -11591,7 +11591,7 @@
       ],
       "lng": 126.9811749103,
       "lat": 37.2665289945,
-      "modifiedTime": "20261217210420",
+      "modifiedTime": "20261218165820",
       "place": "경기아트센터 소극장 / 경기아트센터 컨벤션홀 / 경기문화재단 예술인의집(다목적홀)",
       "playtime": "10:30~17:00",
       "fee": "- 20,000원- 얼리버드 할인가 14,000원",
@@ -23362,42 +23362,6 @@
       ]
     },
     {
-      "id": "4127713",
-      "title": "《소장품, 시대의 장면들》",
-      "startDate": "2026-10-16",
-      "endDate": "2026-12-06",
-      "sido": "서울",
-      "sigungu": "종로구",
-      "address": "서울특별시 종로구 동숭길 3 (동숭동)",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/18/4127718_image2_1.jpg",
-      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/18/4127718_image3_1.jpg",
-      "tel": "02-760-4850",
-      "homepage": "https://www.arko.or.kr",
-      "overview": "《소장품, 시대의 장면들》은 아르코미술관 소장품 가운데 70점을 선별해, 한국 현대미술의 주요한 흐름과 아르코미술관의 전시 역사 속에서 소장품이 지닌 의미와 가치를 조명한다. 1970년대부터 2000년대까지 아르코미술관 전시에 참여했던 작가 60인의 작품을 따라, 그 시기 한국 현대미술의 다양한 경향과 작가들의 예술적 성취를 다시 들여다본다. 작품 곁에는 작가들의 활동과 미술관의 전시사를 보여주는 아카이브 자료가 함께 배치 된다. 여기에 외부 연구자들이 이번 전시를 위해 진행한 소장품 연구 성과가 더해져, 한국 현대미술의 다층적인 이야기를 펼쳐진다.",
-      "tags": [
-        "가을"
-      ],
-      "months": [
-        "2026-10",
-        "2026-11",
-        "2026-12"
-      ],
-      "lng": 127.0032561826,
-      "lat": 37.5805022888,
-      "modifiedTime": "20261016092505",
-      "place": "아르코미술관 제1,2전시실",
-      "playtime": "11:00~19:00",
-      "fee": "무료",
-      "sponsor": "한국문화예술위원회",
-      "program": "- 주요 프로그램 : 한국 현대미술 작가 작품 전시",
-      "photos": [
-        "https://tong.visitkorea.or.kr/cms/resource/14/4127714_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/15/4127715_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/16/4127716_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/17/4127717_image2_1.jpg"
-      ]
-    },
-    {
       "id": "2754710",
       "title": "2026 대한민국 산림박람회",
       "startDate": "2026-10-16",
@@ -30003,34 +29967,6 @@
       ]
     },
     {
-      "id": "3352452",
-      "title": "코믹월드 WINTER 2026",
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-13",
-      "sido": "경기",
-      "sigungu": "고양시",
-      "address": "경기도 고양시 일산서구 킨텍스로 217-60 (대화동)",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image2_1.jpg",
-      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image3_1.jpg",
-      "tel": "02-6010-9536",
-      "homepage": "https://comicw.co.kr/",
-      "overview": "대한민국 대표 동인 행사 코믹월드는 아마추어 만화가들이 직접 창작한 만화창작품을 전시 및 판매하는 이벤트이다. 개인 또는 동아리가 직접 만든 창작품(회지·팬시·일러스트 등)을 전시하거나 판매할 수 있다. 관람객분들은 코믹월드에서 자유롭게 아마추어 만화가들의 작품과 소통할 수 있다. 자신의 창작품을 소개하고 교류할 수 있는 장을 만들며, 나아가 만화를 사랑하는 사람들 간의 커뮤니케이션을 공유할 수 있는 창작 이벤트들로 구성된 행사이다. 다양한 랜덤 상품을 증정 받을 수 있는 가챠추첨소와 스탬프 이벤트가 있으며 우수회지 콘테스트의 우수회지 선정을 위한 현장 스티커 투표가 진행된다. 댄스, 노래, 퍼포먼스 등 넘치는 끼를 뽐내는 코스프레 무대 행사 시간에 최종 수상작이 발표된다.",
-      "tags": [
-        "겨울"
-      ],
-      "months": [
-        "2026-12"
-      ],
-      "lng": 126.7458028497,
-      "lat": 37.6689334781,
-      "modifiedTime": "20261130145231",
-      "place": "일산 킨텍스 제1전시장",
-      "playtime": "11:00~17:30",
-      "fee": "- 사전예매가 7,000원- 현장구매가 10,000원",
-      "sponsor": "㈜코믹월드",
-      "program": "- 주요 프로그램 : 개인 또는 동아리가 직접 만든 창작품(회지·팬시·일러스트 등) 전시\n- 부대 행사 및 프로그램 : 코스프레 무대행사 / 가챠추첨소(랜덤 상품 수령) / DJ부스존 / 서울문구전"
-    },
-    {
       "id": "4115260",
       "title": "쿼드, 연극의 질문들：〈서안화차〉",
       "startDate": "2026-12-16",
@@ -30091,6 +30027,42 @@
         "https://tong.visitkorea.or.kr/cms/resource/20/4185720_image2_1.png",
         "https://tong.visitkorea.or.kr/cms/resource/18/4185718_image2_1.jpg",
         "https://tong.visitkorea.or.kr/cms/resource/19/4185719_image2_1.jpg"
+      ]
+    },
+    {
+      "id": "4127713",
+      "title": "《2026 ARKO LEAP》",
+      "startDate": "2026-12-18",
+      "endDate": "2027-02-14",
+      "sido": "서울",
+      "sigungu": "종로구",
+      "address": "서울특별시 종로구 동숭길 3 (동숭동)",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/92/4279092_image2_1.jpg",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/92/4279092_image3_1.jpg",
+      "tel": "02-760-4850",
+      "homepage": "https://www.arko.or.kr",
+      "overview": "한국문화예술위원회 지역예술도약지원사업(ARKO LEAP)의 일환으로 김영진, 이하림, 정민정, 진주아 네 작가의 전시를 개최한다. ARKO LEAP은 지역에서 독자적인 작업 세계를 쌓아 온 작가들의 제작과 전시, 비평의 경로를 확장하는 사업이다. 대전과 강원, 전남과 제주에서 활동해 온 네 작가는 사물과 장소, 신체에 남은 시간과 기억을 탐구한다. 모으고, 놓고, 꿰매고, 기다리는 각자의 방식으로 시간이 물질 위에 드러나는 형식을 찾는다. 각자의 제목을 지닌 네 개의 전시는 서로 다른 매체와 조형 언어로 동시대의 예술과 삶이 놓인 조건을 살핀다.",
+      "tags": [
+        "겨울"
+      ],
+      "months": [
+        "2026-12",
+        "2027-01",
+        "2027-02"
+      ],
+      "lng": 127.0032561826,
+      "lat": 37.5805022888,
+      "modifiedTime": "20261218155116",
+      "place": "아르코미술관 제1,2전시실",
+      "playtime": "11:00~19:00",
+      "fee": "무료",
+      "sponsor": "한국문화예술위원회",
+      "program": "- 주요 프로그램 : 한국 현대미술 작가 작품 전시",
+      "photos": [
+        "https://tong.visitkorea.or.kr/cms/resource/95/4279095_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/96/4279096_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/93/4279093_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/94/4279094_image2_1.jpg"
       ]
     },
     {
@@ -30205,6 +30177,35 @@
         "https://tong.visitkorea.or.kr/cms/resource/05/4010705_image2_1.JPG",
         "https://tong.visitkorea.or.kr/cms/resource/04/4010704_image2_1.JPG"
       ]
+    },
+    {
+      "id": "4181749",
+      "title": "횡성 트윙클 크리스마스가든 축제",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-27",
+      "sido": "강원",
+      "sigungu": "횡성군",
+      "address": "강원특별자치도 횡성군 횡성읍 문예로 75 횡성문화체육공원 일원 (부대행사장: 횡성 3·1공원)",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image2_1.jpg",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image3_1.jpg",
+      "tel": "033-808-8007033-808-8009",
+      "homepage": "",
+      "overview": "횡성 트윙클 크리스마스가든은 (재)횡성문화관광재단이 겨울철 관광 비수기 극복과 야간관광 활성화를 위해 처음 선보이는 겨울 축제이다. 축제는 2026년 12월 18일부터 27일까지 10일간 매일 17시부터 21시까지 횡성문화체육공원 일원과 횡성 3·1공원에서 열린다. '화이트 트윙클 빌리지(WHITE TWINKLE VILLAGE)'를 콘셉트로, 순백의 화이트 트리와 골드빛 별빛 오브제로 축제장 전체를 눈 내리는 겨울 마을처럼 연출한다. 축제장은 화이트 LED 트리와 스노우 연출로 꾸민 '스노우포레스트', 지오데식 돔과 유럽형 크리스마스마켓, 불멍존이 모인 '크리스마스빌리지', 별빛 게이트와 대형 눈사람 조형물, 일루미네이션 포토존으로 구성된 '트윙클파크'로 나뉜다. 매일 저녁에는 겨울밤 재즈 공연인 트윙클 콘서트가 열린다. 부대행사장인 3·1공원에서는 횡성한우를 모티브로 한 크리스마스 캐릭터 '우돌프'를 만날 수 있는 우돌프 빌리지가 운영된다. 입장료는 무료이다.",
+      "tags": [
+        "꽃/자연",
+        "겨울"
+      ],
+      "months": [
+        "2026-12"
+      ],
+      "lng": 127.9752016946,
+      "lat": 37.4886360325,
+      "modifiedTime": "20261218154612",
+      "place": "횡성문화체육공원 일원 (부대행사장: 횡성 3·1공원)",
+      "playtime": "17:00~21:00",
+      "fee": "입장 무료 (상품 구매 비용 별도)",
+      "sponsor": "(재)횡성문화관광재단",
+      "program": "1. 메인프로그램\n- 스노우포레스트 : 화이트 로드, 트리숲, 트리정원\n- 크리스마스빌리지 : 트윙클 스테이션 돔, 크리스마스마켓, 불멍존\n- 트윙클파크 : 별빛 게이트, 눈사람 조형물, 일루미네이션 포토존\n\n2. 부대프로그램\n- 트윙클 콘서트 : 겨울밤 재즈 공연\n- 개막식\n- 우돌프 빌리지 : 3·1공원, 크리스마스 캐릭터 전시\n\n3. 소비자 참여 프로그램\n- 포토부스\n- 크리스마스 체험 프로그램\n- 겨울간식 굽기 체험\n\n4. 기타 내용\n- 크리스마스마켓 : 겨울 먹거리·음료, 크리스마스 소품\n- 푸드트럭"
     },
     {
       "id": "4271041",
@@ -30621,6 +30622,44 @@
       ]
     },
     {
+      "id": "4278637",
+      "title": "도민화합 새해맞이 타종식",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "sido": "경북",
+      "sigungu": "영덕군",
+      "address": "경상북도 영덕군 강구면 삼사리 185-1 삼사해상공원",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/54/4278654_image2_1.jpg",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/54/4278654_image3_1.jpg",
+      "tel": "054-730-5852",
+      "homepage": "https://ydstay.kr/",
+      "overview": "동해를 품은 삼사해상공원에서 붉은 양의 해, 정미년(丁未年)의 첫 종소리를 함께 울리는 새해맞이 행사이다. 한 해의 마지막 밤인 12월 31일 자정, 카운트다운과 함께 경북대종이 울리면 도민과 방문객 모두가 새해 첫 순간을 함께 맞이하게 된다. 본행사는 영덕군 여성합창단의 식전공연으로 문을 열고, 붉은 말을 보내고 붉은 양을 맞이하는 무용 퍼포먼스가 분위기를 달군다. 타종 직후에는 군수와 의장의 새해 덕담이 이어지고, 인기 밴드 데이브레이크가 새해 첫 무대를 장식하며 행운의 복주머니 나눔 이벤트도 함께 열린다. 저녁 8시부터는 삼사해상공원 주차장 부대행사장에서 한지 소원등 만들기, 6개월 뒤 주소지로 엽서가 도착하는 느린 우체통, 얼음조각 포토존 등 체험과 먹거리가 운영되어 본행사를 기다리는 시간까지 즐겁게 보낼 수 있다. 올겨울 영덕에서 종소리와 함께 새해 소망을 나누는 특별한 밤이 될 것이다.",
+      "tags": [
+        "겨울"
+      ],
+      "months": [
+        "2026-12",
+        "2027-01"
+      ],
+      "lng": 129.3857788378,
+      "lat": 36.3484088813,
+      "modifiedTime": "20261218132029",
+      "place": "삼사해상공원",
+      "playtime": "20:00~01:00",
+      "fee": "무료",
+      "sponsor": "경상북도, 영덕군 / (재)영덕문화관광재단",
+      "program": "1. 식전행사\n- 영덕군여성합창단 공연, 무용 퍼포먼스\n2. 자정축원\n- 새해맞이 카운트다운, 경북대종 타종, 새해 덕담\n3. 부대행사\n- 먹거리 부스, 스탬프 체험존, 포토존(얼음조각, 경관조명)",
+      "photos": [
+        "https://tong.visitkorea.or.kr/cms/resource/48/4278648_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/55/4278655_image2_1.png",
+        "https://tong.visitkorea.or.kr/cms/resource/50/4278650_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/51/4278651_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/49/4278649_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/53/4278653_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/52/4278652_image2_1.jpg"
+      ]
+    },
+    {
       "id": "140682",
       "title": "서천 마량진항 해넘이 해돋이 행사",
       "startDate": "2026-12-31",
@@ -30648,6 +30687,44 @@
       "fee": "무료",
       "sponsor": "서면개발위원회",
       "program": "1. 메인프로그램\n- 새해맞이 불꽃놀이, 일출 맞이 행사, 지역 가수 공연 등\n2. 부대프로그램\n- 소원등·소원패달기, 떡국 나눔 행사, 신년 운세 이벤트, 포토존 조성 등"
+    },
+    {
+      "id": "661446",
+      "title": "여수향일암일출제",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "sido": "전남",
+      "sigungu": "여수시",
+      "address": "전남광주통합특별시 여수시 돌산읍 향일암로 60 향일암 일출공원 및 대한불교조계종 향일암 일원",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/34/4278334_image2_1.jpg",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/34/4278334_image3_1.jpg",
+      "tel": "061-659-4743",
+      "homepage": "http://www.yeosu.go.kr/tour",
+      "overview": "향일암은 전국 4대 관음처로 국내 최고의 기도처이다. 향일암은 매년 12월 31일이 되면 새해에 대한 소망을 기원하는 일출제 행사를 가진다. 주요 행사로는 일몰, 일출감상, 제야의 종 타종, 소원지 달기 등의 체험행사가한국의 4대 관음기도처의 하나인 여수 향일암에서는 매년 12월 31일이 되면 새해에 대한 소망을 기원하는 행사를 갖는다. 향일암은 ‘해를 향해 있다’는 이름처럼 일출 명소로 널리 알려져, 향일암일출제는 매년 사람들의 발길이 잦고 새해 소망을 간절히 바라는 사람들이 찾아든다. 연말 일몰 관람을 시작으로 관광객 즉석 참여마당, 소원 촛불 밝히기, 제야의 종 타종, 신년축하 불꽃쇼 등 새해를 맞이하는 전야제가 열린다. 새해 첫 일출을 보기 위해 새벽부터 추운 밤바다의 바람을 맞으면서 기다리다 보면 타악공연, 새해 덕담 나누기 등의 행사가 펼쳐지고, 해가 수평선 너머에서 점점 그 모습을 드러낸다. 수평선에 걸려 있던 해가 하늘로 올라가는 찰나 사람들의 탄성은 그칠 줄 모르며 해맞이행사의 절정을 맞이한다.",
+      "tags": [
+        "겨울"
+      ],
+      "months": [
+        "2026-12",
+        "2027-01"
+      ],
+      "lng": 127.8029798352,
+      "lat": 34.5938008331,
+      "modifiedTime": "20261218111850",
+      "place": "향일암 일출공원 및 대한불교조계종 향일암 일원",
+      "playtime": "20:00~10:00",
+      "fee": "무료",
+      "sponsor": "여수시 / 여수향일암일출제추진위원회",
+      "program": "1. 메인프로그램\n- 일몰감상, 개막식, 제야의 종 타종, 신년 불꽃쇼, 일출감상\n2. 부대프로그램\n- 식전공연, 소원지달기, 이니셜 소원팔찌만들기, 정미년 붉은양 키링만들기, 해오름 소원등 만들기, 새해덕담엽서쓰기 등",
+      "photos": [
+        "https://tong.visitkorea.or.kr/cms/resource/33/4278333_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/39/4278339_image2_1.png",
+        "https://tong.visitkorea.or.kr/cms/resource/35/4278335_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/36/4278336_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/32/4278332_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/37/4278337_image2_1.jpg",
+        "https://tong.visitkorea.or.kr/cms/resource/38/4278338_image2_1.jpg"
+      ]
     },
     {
       "id": "2642299",
@@ -30722,40 +30799,6 @@
       ]
     },
     {
-      "id": "3049823",
-      "title": "제4회 겨울엔 양평",
-      "startDate": "2026-12-31",
-      "endDate": "2026-12-31",
-      "sido": "경기",
-      "sigungu": "양평군",
-      "address": "경기도 양평군 양평읍 양평시장길 11-1",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/63/4173763_image2_1.jpg",
-      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/63/4173763_image3_1.jpg",
-      "tel": "031-770-1072",
-      "homepage": "https://겨울엔양평.kr",
-      "overview": "겨울엔 양평은 겨울철 관광 비수기 지역관광 활성화와 양평군 관광자원 홍보를 위해 추진하는 겨울철 관광행사이다. 2026년 12월 1일부터 2027년 1월 31일까지 양평군 관내 64개소의 관광지 및 업체가 참여하는 스탬프투어를 운영하며, 주요 테마는 양평 겨울 간식여행, 전국 겨울 간식여행, 세계 겨울 간식여행, 양평 겨울 간식운동회, 겨울힐링 간식스테이, 겨울 별&빛 야행 등 6개 분야이다. 참여자는 각 테마별 지정 장소를 방문하여 스탬프를 인증하고, 인증 개소 수에 따라 리워드를 받을 수 있다. 2개 이상은 양춘이 키링, 4개 이상은 양춘이 머플러, 6개 이상은 양춘이 망토 담요가 지급된다. 또한 참여 후기 인증 이벤트와 야행 인증 이벤트를 같은 기간 운영하여 관광객의 자발적인 참여와 지역 관광지 방문을 유도하는 프로그램이다. 아울러 2026년 12월 31일 목요일 11시부터 18시 40분까지 양강섬 출렁다리 일원에서 겨울철 야간관광 활성화와 신규 관광자원 홍보를 위한 불빛愛 행사를 개최한다. 주요 프로그램은 축하공연, 출렁다리 점등식, 불꽃쇼이며, 부대 프로그램으로 겨울간식 페이스 아트, 구운간식 체험, 영수증 구매인증 이벤트, 겨울간식 사생대회, 무대 현장 이벤트 등을 운영한다. 겨울철 대표 먹거리인 간식을 주제로 체험·참여형 프로그램과 야간 경관 콘텐츠를 결합하여 양평군의 겨울 관광 매력을 알리고 지역 상권 및 관광 활성화를 도모하는 행사이다.",
-      "tags": [
-        "겨울"
-      ],
-      "months": [
-        "2026-12"
-      ],
-      "lng": 127.4920824556,
-      "lat": 37.4898308439,
-      "modifiedTime": "20261124174742",
-      "place": "양평 물맑은시장 / 양강섬 출렁다리",
-      "playtime": "11:00~18:40",
-      "fee": "무료",
-      "sponsor": "양평군(관광과)",
-      "program": "[불빛愛]\n- 기간 : 2026. 12. 31.(목) / 11:00~18:40\n- 장소 : 양강섬 출렁다리 일원\n- 주요 프로그램 : 공연 프로그램(축하공연) / 출렁다리 점등식 / 불꽃쇼\n- 부대 행사 및 프로그램 : 겨울간식 페이트 아트 / 구운간식 체험 / 영수증 구매인증 이벤트 / 겨울간식 사생대회 / 무대 현장 이벤트 등\n\n[스탬프 투어]\n- 기간 : 2026. 12. 01.~2027. 01. 31.\n- 장소 : 관내 64개소 업체 및 관광지 등\n- 주요 프로그램 : 스탬프투어 참여 및 인증(운영테마 : 양평겨울 간식여행·전국겨울 간식여행·세계겨울 간식여행·양평겨울 간식운동회·겨울힐링 간식스테이·겨울 별&빛 야행)\n- 부대 행사 및 프로그램 : 인증 개소에 따른 리워드 지급 / 참여 후기 인증 이벤트(26. 12. 1.~27. 1. 31.) / 야행 인증 이벤트(26. 12. 1.~27. 1. 31.)",
-      "photos": [
-        "https://tong.visitkorea.or.kr/cms/resource/67/4173767_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/66/4173766_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/65/4173765_image2_1.jpg",
-        "https://tong.visitkorea.or.kr/cms/resource/64/4173764_image2_1.jpg"
-      ]
-    },
-    {
       "id": "3420072",
       "title": "2027 선양 맨몸마라톤",
       "startDate": "2027-01-01",
@@ -30820,8 +30863,8 @@
     {
       "id": "386053",
       "title": "평창송어축제",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
+      "startDate": "2027-01-08",
+      "endDate": "2027-02-09",
       "sido": "강원",
       "sigungu": "평창군",
       "address": "강원특별자치도 평창군 진부면 경강로 3562 진부면 오대천 평창송어축제장",
@@ -30835,19 +30878,20 @@
         "겨울"
       ],
       "months": [
-        "2027-01"
+        "2027-01",
+        "2027-02"
       ],
       "lng": 128.5569912325,
       "lat": 37.633179513,
-      "modifiedTime": "20261210090633",
+      "modifiedTime": "20261218142036",
       "place": "진부면 오대천 평창송어축제장",
       "playtime": "09:00~17:00",
       "fee": "유료",
       "sponsor": "평창송어축제위원회",
       "program": "1. 송어잡기\n- 송어 얼음낚시, 송어 텐트낚시, 맨손잡기, 실내낚시\n2. 겨울레포츠\n- 눈썰매, 회전눈썰매, 스노우래프팅, 얼음카트, 범퍼카, 얼음자전거, 전통썰매\n3. 부대프로그램\n- 통기타 공연\n4. 소비자 참여 프로그램\n- 송어낚시대회(매주 토, 일요일), 보이는라디오\n5. 기타 내용\n- 다양한 공연, 황금송어잡기\n\n[이용요금]\n송어 얼음낚시 : 25,000원\n송어 얼음낚시+ 놀이시설 종합(원) : 43,000원\n송어 텐트낚시 : 43,000원 (예약만 가능)\n송어 텐트낚시+ 놀이시설 종합(원) : 49,000원(예약만 가능)\n송어 맨손잡기 : 20,000원\n송어 실내낚시 : 20,000원\n놀이시설 종합 : 28,000원 (눈썰매, 스노우래프팅, 아르고, 얼음자전거, 범퍼카, 얼음카트 각 8000원)",
       "photos": [
-        "https://tong.visitkorea.or.kr/cms/resource/67/4187867_image2_1.jpg",
         "https://tong.visitkorea.or.kr/cms/resource/10/4234410_image2_1.JPG",
+        "https://tong.visitkorea.or.kr/cms/resource/69/4278869_image2_1.PNG",
         "https://tong.visitkorea.or.kr/cms/resource/15/4234415_image2_1.JPG",
         "https://tong.visitkorea.or.kr/cms/resource/14/4234414_image2_1.JPG",
         "https://tong.visitkorea.or.kr/cms/resource/12/4234412_image2_1.JPG",
@@ -30898,6 +30942,34 @@
         "https://tong.visitkorea.or.kr/cms/resource/89/3064889_image2_1.png",
         "https://tong.visitkorea.or.kr/cms/resource/90/3064890_image2_1.png"
       ]
+    },
+    {
+      "id": "3352452",
+      "title": "코믹월드 341 일산",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-10",
+      "sido": "경기",
+      "sigungu": "고양시",
+      "address": "경기도 고양시 일산서구 킨텍스로 217-60 (대화동)",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/56/4279056_image2_1.jpg",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/56/4279056_image3_1.jpg",
+      "tel": "02-6010-9536",
+      "homepage": "https://comicw.co.kr/",
+      "overview": "대한민국 대표 동인 행사 코믹월드는 아마추어 만화가들이 직접 창작한 만화창작품을 전시 및 판매하는 이벤트이다. 개인 또는 동아리가 직접 만든 창작품(회지·팬시·일러스트 등)을 전시하거나 판매할 수 있다. 관람객들은 코믹월드에서 자유롭게 아마추어 만화가들의 작품과 소통할 수 있다. 자신의 창작품을 소개하고 교류할 수 있는 장을 만들며, 나아가 만화를 사랑하는 사람들 간의 커뮤니케이션을 공유할 수 있는 창작 이벤트들로 구성된 행사이다. 다양한 랜덤 상품을 증정 받을 수 있는 가챠추첨소와 스탬프 이벤트가 있으며 우수회지 콘테스트의 우수회지 선정을 위한 현장 스티커 투표가 진행된다. 댄스, 노래, 퍼포먼스 등 넘치는 끼를 뽐내는 코스프레 무대 행사 시간에 최종 수상작이 발표된다.",
+      "tags": [
+        "겨울"
+      ],
+      "months": [
+        "2027-01"
+      ],
+      "lng": 126.7458028497,
+      "lat": 37.6689334781,
+      "modifiedTime": "20261218153347",
+      "place": "일산 킨텍스 제1전시장",
+      "playtime": "11:00~17:30",
+      "fee": "- 사전예매가 7,000원- 현장구매가 10,000원",
+      "sponsor": "㈜코믹월드",
+      "program": "- 주요 프로그램 : 개인 또는 동아리가 직접 만든 창작품(회지·팬시·일러스트 등) 전시\n- 부대 행사 및 프로그램 : 코스프레 무대행사 / 가챠추첨소(랜덤 상품 수령) / DJ부스존 / 서울문구전"
     },
     {
       "id": "1882134",
